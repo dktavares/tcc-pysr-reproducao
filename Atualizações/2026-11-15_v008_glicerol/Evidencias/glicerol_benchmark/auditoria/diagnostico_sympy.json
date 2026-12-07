@@ -1,0 +1,38 @@
+{
+  "sympy_version": "1.14.0",
+  "raw_g": "((-2.3926200488778715 / (x0 * -0.19113114999567846)) * 0.0006618289525762126) + (0.139199470765849 / (exp(x0) + (x0 + -0.3798683255874515)))",
+  "str_sympy_g": "0.139199470765849/(x0 + exp(x0) - 0.3798683255874515) - 2.3926200488778715*0.0006618289525762126/x0*(-0.19113114999567846)",
+  "srepr_objeto": "Add(Mul(Float('0.13919947076584899', precision=53), Pow(Add(Symbol('x0'), exp(Symbol('x0')), Float('-0.3798683255874514969', precision=56)), Integer(-1))), Mul(Integer(-1), Float('0.0006618289525762126047', precision=56), Float('2.3926200488778715005', precision=60), Pow(Mul(Float('-0.19113114999567846', precision=60), Symbol('x0')), Integer(-1))))",
+  "diferenca_simplificada_g": "0.0079822572469041943/x0",
+  "amostras": [
+    {
+      "x": 0.0,
+      "mu_lambda_objeto": null,
+      "mu_texto_reinterpretado": null,
+      "status_objeto": "nonfinite",
+      "status_texto": "nonfinite"
+    },
+    {
+      "x": 0.1,
+      "mu_lambda_objeto": 0.02515139127822862,
+      "mu_texto_reinterpretado": 0.017169134031324428,
+      "status_objeto": "finite",
+      "status_texto": "finite"
+    },
+    {
+      "x": 1.0,
+      "mu_lambda_objeto": 0.04998120837782069,
+      "mu_texto_reinterpretado": 0.0419989511309165,
+      "status_objeto": "finite",
+      "status_texto": "finite"
+    },
+    {
+      "x": 3.0,
+      "mu_lambda_objeto": 0.026676727482913207,
+      "mu_texto_reinterpretado": 0.018694470236009016,
+      "status_objeto": "finite",
+      "status_texto": "finite"
+    }
+  ],
+  "nota": "parse_expr evaluate=False reproduz a representação investigada; não se reconstituiu o objeto em memória da execução passada. Evidência adicional: previsões/perda/diagnóstico gravados coincidem com a forma bruta."
+}

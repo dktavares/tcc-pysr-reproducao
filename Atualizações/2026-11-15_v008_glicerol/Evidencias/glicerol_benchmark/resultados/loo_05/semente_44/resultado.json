@@ -1,0 +1,528 @@
+{
+  "held_index_zero_based": 4,
+  "held_S_g_L": 100.0,
+  "train_S_g_L": [
+    10.0,
+    20.0,
+    30.0,
+    50.0,
+    150.0,
+    200.0,
+    250.0,
+    300.0
+  ],
+  "x_all": [
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0
+  ],
+  "extrapolation": false,
+  "manifest_hashes": {
+    "dados_sha256": "c43fdff0cd3747e259742fab46b92a6e2df1f805e8eadd7966dad2628db56465",
+    "protocolo_sha256": "d38323e1b40803d5d20ae7204143d67dc362b76bd1c3656933f2fc818280f7cd",
+    "runner_sha256": "a7109f173b14931f58dc28aff5962aba3c8caa0f9b62e06f7fafe204ccf03bb1",
+    "fonte_html_sha256": "119a579f6c98b496315c67c3fc10a9bc474979d410a1c60f4fc439b75642799f",
+    "auditoria_sha256": "38b36bfb1baffe7d2e054323d58f8451dd601009c7890d999ea9cfd8b289ccb7",
+    "adendo_fonte_sha256": "fe920b820e24d4e4a2bed7aef04774be75f2ffa2f03db48c3f6ee26a7d3eef64",
+    "dados_conferidos_sha256": "18c1f046363cececb0a92f7356343a45b9e25c87a86df6fa0b0bea58471dc130"
+  },
+  "seed": 44,
+  "failed": false,
+  "timeout_reached": false,
+  "fit_duration_seconds": 4.331426599994302,
+  "candidate_count": 9,
+  "candidates": [
+    {
+      "candidate_index": 0,
+      "equation_normalized_x": "x*(0.016327089995446735)",
+      "complexity_g": 1,
+      "loss_train": 0.0002469482885167,
+      "score_original": 0.0,
+      "score_original_repr": "0.0",
+      "score_status": "finite",
+      "diagnostic": {
+        "principal_0_315_g_L": {
+          "admissible": true,
+          "finite": true,
+          "nonnegative": true,
+          "amplitude_ok": true,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.15
+          ],
+          "minimum_h_1": 0.0,
+          "maximum_h_1": 0.05143033348565721,
+          "peak_x_grid": 3.15,
+          "continuous_validity_proved": false
+        },
+        "ablacao_local": {
+          "admissible": true,
+          "finite": true,
+          "nonnegative": true,
+          "amplitude_ok": true,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.1500000000000004
+          ],
+          "minimum_h_1": 0.0,
+          "maximum_h_1": 0.05143033348565722,
+          "peak_x_grid": 3.1500000000000004,
+          "continuous_validity_proved": false
+        }
+      }
+    },
+    {
+      "candidate_index": 1,
+      "equation_normalized_x": "x*(0.03662500000000007/x)",
+      "complexity_g": 3,
+      "loss_train": 2.329259936043855e-05,
+      "score_original": 1.1805216351872745,
+      "score_original_repr": "1.1805216351872745",
+      "score_status": "finite",
+      "diagnostic": {
+        "principal_0_315_g_L": {
+          "admissible": false,
+          "finite": false,
+          "nonnegative": false,
+          "amplitude_ok": false,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.15
+          ],
+          "minimum_h_1": null,
+          "maximum_h_1": null,
+          "peak_x_grid": null,
+          "continuous_validity_proved": false
+        },
+        "ablacao_local": {
+          "admissible": false,
+          "finite": false,
+          "nonnegative": false,
+          "amplitude_ok": false,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.1500000000000004
+          ],
+          "minimum_h_1": null,
+          "maximum_h_1": null,
+          "peak_x_grid": null,
+          "continuous_validity_proved": false
+        }
+      }
+    },
+    {
+      "candidate_index": 2,
+      "equation_normalized_x": "x*(0.1601822377085776/exp(x))",
+      "complexity_g": 4,
+      "loss_train": 1.4107512784175569e-05,
+      "score_original": 0.5014282090451044,
+      "score_original_repr": "0.5014282090451044",
+      "score_status": "finite",
+      "diagnostic": {
+        "principal_0_315_g_L": {
+          "admissible": true,
+          "finite": true,
+          "nonnegative": true,
+          "amplitude_ok": true,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.15
+          ],
+          "minimum_h_1": 0.0,
+          "maximum_h_1": 0.05892775163348795,
+          "peak_x_grid": 1.000125,
+          "continuous_validity_proved": false
+        },
+        "ablacao_local": {
+          "admissible": true,
+          "finite": true,
+          "nonnegative": true,
+          "amplitude_ok": true,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.1500000000000004
+          ],
+          "minimum_h_1": 0.0,
+          "maximum_h_1": 0.05892775163348796,
+          "peak_x_grid": 1.0001250000000002,
+          "continuous_validity_proved": false
+        }
+      }
+    },
+    {
+      "candidate_index": 3,
+      "equation_normalized_x": "x*(0.13712907701147822/((x + 0.6876365048512686)**2))",
+      "complexity_g": 6,
+      "loss_train": 2.585748581236419e-06,
+      "score_original": 0.8483462122338699,
+      "score_original_repr": "0.8483462122338699",
+      "score_status": "finite",
+      "diagnostic": {
+        "principal_0_315_g_L": {
+          "admissible": true,
+          "finite": true,
+          "nonnegative": true,
+          "amplitude_ok": true,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.15
+          ],
+          "minimum_h_1": 0.0,
+          "maximum_h_1": 0.049855209298086046,
+          "peak_x_grid": 0.688275,
+          "continuous_validity_proved": false
+        },
+        "ablacao_local": {
+          "admissible": true,
+          "finite": true,
+          "nonnegative": true,
+          "amplitude_ok": true,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.1500000000000004
+          ],
+          "minimum_h_1": 0.0,
+          "maximum_h_1": 0.04985520929808605,
+          "peak_x_grid": 0.6882750000000001,
+          "continuous_validity_proved": false
+        }
+      }
+    },
+    {
+      "candidate_index": 4,
+      "equation_normalized_x": "x*(0.10101852161443489/(x**0.3697717078703513 + x**2))",
+      "complexity_g": 8,
+      "loss_train": 1.556288978450966e-06,
+      "score_original": 0.2538554626393432,
+      "score_original_repr": "0.2538554626393432",
+      "score_status": "finite",
+      "diagnostic": {
+        "principal_0_315_g_L": {
+          "admissible": false,
+          "finite": false,
+          "nonnegative": false,
+          "amplitude_ok": false,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.15
+          ],
+          "minimum_h_1": null,
+          "maximum_h_1": null,
+          "peak_x_grid": null,
+          "continuous_validity_proved": false
+        },
+        "ablacao_local": {
+          "admissible": false,
+          "finite": false,
+          "nonnegative": false,
+          "amplitude_ok": false,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.1500000000000004
+          ],
+          "minimum_h_1": null,
+          "maximum_h_1": null,
+          "peak_x_grid": null,
+          "continuous_validity_proved": false
+        }
+      }
+    },
+    {
+      "candidate_index": 5,
+      "equation_normalized_x": "x*(0.10011034568958088/(x**2 + (x - 0.05362353902006146)**0.31226257274534963))",
+      "complexity_g": 10,
+      "loss_train": 1.2688218650911726e-06,
+      "score_original": 0.10210766133559485,
+      "score_original_repr": "0.10210766133559485",
+      "score_status": "finite",
+      "diagnostic": {
+        "principal_0_315_g_L": {
+          "admissible": false,
+          "finite": false,
+          "nonnegative": false,
+          "amplitude_ok": false,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.15
+          ],
+          "minimum_h_1": null,
+          "maximum_h_1": null,
+          "peak_x_grid": null,
+          "continuous_validity_proved": false
+        },
+        "ablacao_local": {
+          "admissible": false,
+          "finite": false,
+          "nonnegative": false,
+          "amplitude_ok": false,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.1500000000000004
+          ],
+          "minimum_h_1": null,
+          "maximum_h_1": null,
+          "peak_x_grid": null,
+          "continuous_validity_proved": false
+        }
+      }
+    },
+    {
+      "candidate_index": 6,
+      "equation_normalized_x": "x*(x**0.4469980416018161*0.06809628417987247/((0.24698207220435645**x + x)*x) - 0.003068935087810093)",
+      "complexity_g": 15,
+      "loss_train": 1.1192890338243527e-06,
+      "score_original": 0.025079022425348242,
+      "score_original_repr": "0.025079022425348242",
+      "score_status": "finite",
+      "diagnostic": {
+        "principal_0_315_g_L": {
+          "admissible": false,
+          "finite": false,
+          "nonnegative": false,
+          "amplitude_ok": false,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.15
+          ],
+          "minimum_h_1": null,
+          "maximum_h_1": null,
+          "peak_x_grid": null,
+          "continuous_validity_proved": false
+        },
+        "ablacao_local": {
+          "admissible": false,
+          "finite": false,
+          "nonnegative": false,
+          "amplitude_ok": false,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.1500000000000004
+          ],
+          "minimum_h_1": null,
+          "maximum_h_1": null,
+          "peak_x_grid": null,
+          "continuous_validity_proved": false
+        }
+      }
+    },
+    {
+      "candidate_index": 7,
+      "equation_normalized_x": "x*(0.06647723636130294*x**0.44436112001601596/(x*(0.47504300846164194**(2*x) + x)) - 0.0026857282922304474)",
+      "complexity_g": 16,
+      "loss_train": 1.114671825531476e-06,
+      "score_original": 0.004133657801663429,
+      "score_original_repr": "0.004133657801663429",
+      "score_status": "finite",
+      "diagnostic": {
+        "principal_0_315_g_L": {
+          "admissible": false,
+          "finite": false,
+          "nonnegative": false,
+          "amplitude_ok": false,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.15
+          ],
+          "minimum_h_1": null,
+          "maximum_h_1": null,
+          "peak_x_grid": null,
+          "continuous_validity_proved": false
+        },
+        "ablacao_local": {
+          "admissible": false,
+          "finite": false,
+          "nonnegative": false,
+          "amplitude_ok": false,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.1500000000000004
+          ],
+          "minimum_h_1": null,
+          "maximum_h_1": null,
+          "peak_x_grid": null,
+          "continuous_validity_proved": false
+        }
+      }
+    },
+    {
+      "candidate_index": 8,
+      "equation_normalized_x": "x*(x**0.2758962491770277*0.036568004702870346/((0.19763486855049933**x + x*0.6318904242492319 - 0.1480521765831558)*x))",
+      "complexity_g": 17,
+      "loss_train": 1.0021719086576354e-06,
+      "score_original": 0.10639048123825223,
+      "score_original_repr": "0.10639048123825223",
+      "score_status": "finite",
+      "diagnostic": {
+        "principal_0_315_g_L": {
+          "admissible": false,
+          "finite": false,
+          "nonnegative": false,
+          "amplitude_ok": false,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.15
+          ],
+          "minimum_h_1": null,
+          "maximum_h_1": null,
+          "peak_x_grid": null,
+          "continuous_validity_proved": false
+        },
+        "ablacao_local": {
+          "admissible": false,
+          "finite": false,
+          "nonnegative": false,
+          "amplitude_ok": false,
+          "cap_h_1": 0.1,
+          "domain_x": [
+            0.0,
+            3.1500000000000004
+          ],
+          "minimum_h_1": null,
+          "maximum_h_1": null,
+          "peak_x_grid": null,
+          "continuous_validity_proved": false
+        }
+      }
+    }
+  ],
+  "selections": {
+    "principal_0_315_g_L": {
+      "failed": false,
+      "selected_index": 3,
+      "equation_normalized_x": "x*(0.13712907701147822/((x + 0.6876365048512686)**2))",
+      "complexity_g": 6,
+      "loss_train": 2.585748581236419e-06,
+      "score_original": 0.8483462122338699,
+      "score_original_repr": "0.8483462122338699",
+      "score_status": "finite",
+      "admissible_count": 3,
+      "eligible_count": 1,
+      "diagnostic": {
+        "admissible": true,
+        "finite": true,
+        "nonnegative": true,
+        "amplitude_ok": true,
+        "cap_h_1": 0.1,
+        "domain_x": [
+          0.0,
+          3.15
+        ],
+        "minimum_h_1": 0.0,
+        "maximum_h_1": 0.049855209298086046,
+        "peak_x_grid": 0.688275,
+        "continuous_validity_proved": false
+      },
+      "train": {
+        "complete": true,
+        "n_total": 8,
+        "n_finite": 8,
+        "n_negative": 0,
+        "rmse_h_1": 0.0026599350660134837,
+        "mae_h_1": 0.002336718523238902
+      },
+      "predictions_mu_h_1": [
+        0.02210435670040365,
+        0.03480881502961824,
+        0.04217514067385881,
+        0.04861076780433192,
+        0.04814727707296093,
+        0.04298040350184877,
+        0.03796806689081455,
+        0.03373898227361813,
+        0.0302520351654514
+      ],
+      "prediction_status": [
+        "finite",
+        "finite",
+        "finite",
+        "finite",
+        "finite",
+        "finite",
+        "finite",
+        "finite",
+        "finite"
+      ]
+    },
+    "ablacao_local": {
+      "failed": false,
+      "selected_index": 3,
+      "equation_normalized_x": "x*(0.13712907701147822/((x + 0.6876365048512686)**2))",
+      "complexity_g": 6,
+      "loss_train": 2.585748581236419e-06,
+      "score_original": 0.8483462122338699,
+      "score_original_repr": "0.8483462122338699",
+      "score_status": "finite",
+      "admissible_count": 3,
+      "eligible_count": 1,
+      "diagnostic": {
+        "admissible": true,
+        "finite": true,
+        "nonnegative": true,
+        "amplitude_ok": true,
+        "cap_h_1": 0.1,
+        "domain_x": [
+          0.0,
+          3.1500000000000004
+        ],
+        "minimum_h_1": 0.0,
+        "maximum_h_1": 0.04985520929808605,
+        "peak_x_grid": 0.6882750000000001,
+        "continuous_validity_proved": false
+      },
+      "train": {
+        "complete": true,
+        "n_total": 8,
+        "n_finite": 8,
+        "n_negative": 0,
+        "rmse_h_1": 0.0026599350660134837,
+        "mae_h_1": 0.002336718523238902
+      },
+      "predictions_mu_h_1": [
+        0.02210435670040365,
+        0.03480881502961824,
+        0.04217514067385881,
+        0.04861076780433192,
+        0.04814727707296093,
+        0.04298040350184877,
+        0.03796806689081455,
+        0.03373898227361813,
+        0.0302520351654514
+      ],
+      "prediction_status": [
+        "finite",
+        "finite",
+        "finite",
+        "finite",
+        "finite",
+        "finite",
+        "finite",
+        "finite",
+        "finite"
+      ]
+    }
+  },
+  "duration_seconds": 4.350436799984891
+}

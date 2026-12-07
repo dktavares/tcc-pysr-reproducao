@@ -1,0 +1,489 @@
+{
+  "hashes": {
+    "dados_sha256": "c43fdff0cd3747e259742fab46b92a6e2df1f805e8eadd7966dad2628db56465",
+    "protocolo_sha256": "d38323e1b40803d5d20ae7204143d67dc362b76bd1c3656933f2fc818280f7cd",
+    "runner_sha256": "a7109f173b14931f58dc28aff5962aba3c8caa0f9b62e06f7fafe204ccf03bb1",
+    "fonte_html_sha256": "119a579f6c98b496315c67c3fc10a9bc474979d410a1c60f4fc439b75642799f",
+    "auditoria_sha256": "38b36bfb1baffe7d2e054323d58f8451dd601009c7890d999ea9cfd8b289ccb7",
+    "adendo_fonte_sha256": "fe920b820e24d4e4a2bed7aef04774be75f2ffa2f03db48c3f6ee26a7d3eef64",
+    "dados_conferidos_sha256": "18c1f046363cececb0a92f7356343a45b9e25c87a86df6fa0b0bea58471dc130"
+  },
+  "avaliado_utc": "2026-11-15T14:14:53.821917+00:00",
+  "n_concentracoes": 9,
+  "n_sementes": 3,
+  "resumo": {
+    "principal_0_315_g_L": {
+      "Monod": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.011349333990911053,
+        "mae_h_1": 0.00897497773142202,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.010158275842954327,
+          "mae_h_1": 0.007333153511469273
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.014780603195140494,
+          "mae_h_1": 0.014721362501256633
+        }
+      },
+      "Haldane": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.0052307813557106704,
+        "mae_h_1": 0.0043731125633913,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.005082234551969457,
+          "mae_h_1": 0.004292406818334907
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.005720397977091625,
+          "mae_h_1": 0.004655582671088674
+        }
+      },
+      "Aiba": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.004347183515583855,
+        "mae_h_1": 0.0037632466313168023,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.004290494648456323,
+          "mae_h_1": 0.0035694837052402595
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.004540023698421058,
+          "mae_h_1": 0.004441416872584704
+        }
+      },
+      "Luong": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.005647314952945732,
+        "mae_h_1": 0.004542146724878747,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.0043220472226485175,
+          "mae_h_1": 0.003495171088067042
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.00883936791394763,
+          "mae_h_1": 0.00820656145371971
+        }
+      },
+      "media": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.011117272597179581,
+        "mae_h_1": 0.009361111111111112,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.010312527056241565,
+          "mae_h_1": 0.008214285714285716
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.01356293202076896,
+          "mae_h_1": 0.013375
+        }
+      },
+      "interpolacao": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.005811231208897589,
+        "mae_h_1": 0.005007936507936511,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.005384284983295473,
+          "mae_h_1": 0.004867346938775513
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.007106335201775949,
+          "mae_h_1": 0.0055
+        }
+      },
+      "PySR_42": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.005368427604890298,
+        "mae_h_1": 0.004753288189938488,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.004481315335144343,
+          "mae_h_1": 0.003916841040192792
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.0077072960436697455,
+          "mae_h_1": 0.007680853214048426
+        }
+      },
+      "PySR_43": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.005837501814274505,
+        "mae_h_1": 0.005358401595688127,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.005362570893263233,
+          "mae_h_1": 0.004817353315321988
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.007259052306878804,
+          "mae_h_1": 0.007252070576969614
+        }
+      },
+      "PySR_44": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.005922138062994852,
+        "mae_h_1": 0.005179425769564455,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.004828124930734358,
+          "mae_h_1": 0.0041678173115281365
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.008731263960822086,
+          "mae_h_1": 0.00872005537269157
+        }
+      },
+      "PySR_mediana_sementes": {
+        "rmse_h_1": 0.005837501814274505,
+        "rmse_min_max_h_1": [
+          0.005368427604890298,
+          0.005922138062994852
+        ],
+        "mae_h_1": 0.005179425769564455,
+        "mae_min_max_h_1": [
+          0.004753288189938488,
+          0.005358401595688127
+        ],
+        "rmse_internas_7_mediana_h_1": 0.004828124930734358,
+        "rmse_extremas_2_mediana_h_1": 0.0077072960436697455,
+        "mae_internas_7_mediana_h_1": 0.0041678173115281365,
+        "mae_extremas_2_mediana_h_1": 0.007680853214048426,
+        "n_complete_seeds": 3,
+        "unit": "h^-1"
+      }
+    },
+    "ablacao_local": {
+      "Monod": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.011349333990911053,
+        "mae_h_1": 0.00897497773142202,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.010158275842954327,
+          "mae_h_1": 0.007333153511469273
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.014780603195140494,
+          "mae_h_1": 0.014721362501256633
+        }
+      },
+      "Haldane": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.0052307813557106704,
+        "mae_h_1": 0.0043731125633913,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.005082234551969457,
+          "mae_h_1": 0.004292406818334907
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.005720397977091625,
+          "mae_h_1": 0.004655582671088674
+        }
+      },
+      "Aiba": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.004347183515583855,
+        "mae_h_1": 0.0037632466313168023,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.004290494648456323,
+          "mae_h_1": 0.0035694837052402595
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.004540023698421058,
+          "mae_h_1": 0.004441416872584704
+        }
+      },
+      "Luong": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.005647314952945732,
+        "mae_h_1": 0.004542146724878747,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.0043220472226485175,
+          "mae_h_1": 0.003495171088067042
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.00883936791394763,
+          "mae_h_1": 0.00820656145371971
+        }
+      },
+      "media": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.011117272597179581,
+        "mae_h_1": 0.009361111111111112,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.010312527056241565,
+          "mae_h_1": 0.008214285714285716
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.01356293202076896,
+          "mae_h_1": 0.013375
+        }
+      },
+      "interpolacao": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.005811231208897589,
+        "mae_h_1": 0.005007936507936511,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.005384284983295473,
+          "mae_h_1": 0.004867346938775513
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.007106335201775949,
+          "mae_h_1": 0.0055
+        }
+      },
+      "PySR_42": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.005368427604890298,
+        "mae_h_1": 0.004753288189938488,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.004481315335144343,
+          "mae_h_1": 0.003916841040192792
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.0077072960436697455,
+          "mae_h_1": 0.007680853214048426
+        }
+      },
+      "PySR_43": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.005837501814274505,
+        "mae_h_1": 0.005358401595688127,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.005362570893263233,
+          "mae_h_1": 0.004817353315321988
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.007259052306878804,
+          "mae_h_1": 0.007252070576969614
+        }
+      },
+      "PySR_44": {
+        "complete": true,
+        "n_total": 9,
+        "n_finite": 9,
+        "n_negative": 0,
+        "rmse_h_1": 0.005922138062994852,
+        "mae_h_1": 0.005179425769564455,
+        "internas_7": {
+          "complete": true,
+          "n_total": 7,
+          "n_finite": 7,
+          "n_negative": 0,
+          "rmse_h_1": 0.004828124930734358,
+          "mae_h_1": 0.0041678173115281365
+        },
+        "extremas_2": {
+          "complete": true,
+          "n_total": 2,
+          "n_finite": 2,
+          "n_negative": 0,
+          "rmse_h_1": 0.008731263960822086,
+          "mae_h_1": 0.00872005537269157
+        }
+      },
+      "PySR_mediana_sementes": {
+        "rmse_h_1": 0.005837501814274505,
+        "rmse_min_max_h_1": [
+          0.005368427604890298,
+          0.005922138062994852
+        ],
+        "mae_h_1": 0.005179425769564455,
+        "mae_min_max_h_1": [
+          0.004753288189938488,
+          0.005358401595688127
+        ],
+        "rmse_internas_7_mediana_h_1": 0.004828124930734358,
+        "rmse_extremas_2_mediana_h_1": 0.0077072960436697455,
+        "mae_internas_7_mediana_h_1": 0.0041678173115281365,
+        "mae_extremas_2_mediana_h_1": 0.007680853214048426,
+        "n_complete_seeds": 3,
+        "unit": "h^-1"
+      }
+    }
+  },
+  "nota": "Medianas de sementes calculadas após agregar nove reservas por semente; dois filtros usam as mesmas buscas."
+}

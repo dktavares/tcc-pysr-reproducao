@@ -1,0 +1,173 @@
+{
+  "status": "passed_source_and_extract_checks",
+  "source_md5": "730070991a92f377f59ba75d89726342",
+  "source_sha256": "1eabd469bad2b3d91aeb625f2c7c730cad9134bd160ff22ad5472e57167558c1",
+  "extract_sha256": "94cd2356e12e021423128711a5e72887d94dddc6f9b57b3892dab9825d00a510",
+  "sheet": "Supp. Fig. S2",
+  "distinct_concentrations_per_strain": 6,
+  "strains": 2,
+  "replicate_estimates": 48,
+  "points": [
+    {
+      "strain": "EM42",
+      "S0_g_L": 0.1,
+      "mean_h_1": 0.52275,
+      "sample_SD_h_1": 0.0612392847770122,
+      "replicate_max_difference": 0.0,
+      "extract_mean_difference": 0.0,
+      "extract_sd_difference": 0.0,
+      "source_cached_mean_difference": 0.0,
+      "source_cached_sd_difference": 3.5388358909926865e-16
+    },
+    {
+      "strain": "EM42",
+      "S0_g_L": 0.25,
+      "mean_h_1": 0.69875,
+      "sample_SD_h_1": 0.05301179114121687,
+      "replicate_max_difference": 0.0,
+      "extract_mean_difference": 0.0,
+      "extract_sd_difference": 0.0,
+      "source_cached_mean_difference": 0.0,
+      "source_cached_sd_difference": 0.0
+    },
+    {
+      "strain": "EM42",
+      "S0_g_L": 0.5,
+      "mean_h_1": 0.8082499999999999,
+      "sample_SD_h_1": 0.04257835913544186,
+      "replicate_max_difference": 0.0,
+      "extract_mean_difference": 0.0,
+      "extract_sd_difference": 0.0,
+      "source_cached_mean_difference": 0.0,
+      "source_cached_sd_difference": 0.0
+    },
+    {
+      "strain": "EM42",
+      "S0_g_L": 1.0,
+      "mean_h_1": 0.96175,
+      "sample_SD_h_1": 0.07434323551384256,
+      "replicate_max_difference": 0.0,
+      "extract_mean_difference": 0.0,
+      "extract_sd_difference": 0.0,
+      "source_cached_mean_difference": 0.0,
+      "source_cached_sd_difference": 1.3877787807814457e-17
+    },
+    {
+      "strain": "EM42",
+      "S0_g_L": 2.0,
+      "mean_h_1": 0.837,
+      "sample_SD_h_1": 0.08036997781095458,
+      "replicate_max_difference": 0.0,
+      "extract_mean_difference": 0.0,
+      "extract_sd_difference": 0.0,
+      "source_cached_mean_difference": 0.0,
+      "source_cached_sd_difference": 0.0
+    },
+    {
+      "strain": "EM42",
+      "S0_g_L": 10.0,
+      "mean_h_1": 0.92875,
+      "sample_SD_h_1": 0.05648819935762394,
+      "replicate_max_difference": 0.0,
+      "extract_mean_difference": 0.0,
+      "extract_sd_difference": 0.0,
+      "source_cached_mean_difference": 0.0,
+      "source_cached_sd_difference": 0.0
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "S0_g_L": 0.1,
+      "mean_h_1": 0.39449999999999996,
+      "sample_SD_h_1": 0.08896628574915333,
+      "replicate_max_difference": 0.0,
+      "extract_mean_difference": 0.0,
+      "extract_sd_difference": 0.0,
+      "source_cached_mean_difference": 5.551115123125783e-17,
+      "source_cached_sd_difference": 1.942890293094024e-16
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "S0_g_L": 0.25,
+      "mean_h_1": 0.5587500000000001,
+      "sample_SD_h_1": 0.0573258231515257,
+      "replicate_max_difference": 0.0,
+      "extract_mean_difference": 0.0,
+      "extract_sd_difference": 0.0,
+      "source_cached_mean_difference": 0.0,
+      "source_cached_sd_difference": 6.938893903907228e-18
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "S0_g_L": 0.5,
+      "mean_h_1": 0.6075,
+      "sample_SD_h_1": 0.03604164258188018,
+      "replicate_max_difference": 0.0,
+      "extract_mean_difference": 0.0,
+      "extract_sd_difference": 0.0,
+      "source_cached_mean_difference": 0.0,
+      "source_cached_sd_difference": 0.0
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "S0_g_L": 1.0,
+      "mean_h_1": 0.60725,
+      "sample_SD_h_1": 0.017895530168173298,
+      "replicate_max_difference": 0.0,
+      "extract_mean_difference": 0.0,
+      "extract_sd_difference": 0.0,
+      "source_cached_mean_difference": 0.0,
+      "source_cached_sd_difference": 0.0
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "S0_g_L": 2.0,
+      "mean_h_1": 0.56775,
+      "sample_SD_h_1": 0.03620658319514097,
+      "replicate_max_difference": 0.0,
+      "extract_mean_difference": 0.0,
+      "extract_sd_difference": 0.0,
+      "source_cached_mean_difference": 0.0,
+      "source_cached_sd_difference": 6.938893903907228e-18
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "S0_g_L": 10.0,
+      "mean_h_1": 0.5075,
+      "sample_SD_h_1": 0.07157979230667456,
+      "replicate_max_difference": 0.0,
+      "extract_mean_difference": 0.0,
+      "extract_sd_difference": 0.0,
+      "source_cached_mean_difference": 0.0,
+      "source_cached_sd_difference": 5.689893001203927e-16
+    }
+  ],
+  "authors_example_Ecoli_0_1g_L_only": [
+    {
+      "formula_cell": "CO13",
+      "recomputed_slope_h_1": 0.5748933923324249,
+      "cached_difference": 0.0,
+      "rounded_table_mu_h_1": 0.575
+    },
+    {
+      "formula_cell": "CP13",
+      "recomputed_slope_h_1": 0.31016680332351304,
+      "cached_difference": 0.0,
+      "rounded_table_mu_h_1": 0.31
+    },
+    {
+      "formula_cell": "CQ13",
+      "recomputed_slope_h_1": 0.42368684341932067,
+      "cached_difference": 0.0,
+      "rounded_table_mu_h_1": 0.424
+    },
+    {
+      "formula_cell": "CR13",
+      "recomputed_slope_h_1": 0.4129383628258464,
+      "cached_difference": 0.0,
+      "rounded_table_mu_h_1": 0.413
+    }
+  ],
+  "no_new_growth_windows_selected": true,
+  "no_kinetic_model_error_computed": true,
+  "scope": "Audits published growth-rate estimates and one authors example, not all OD-to-mu reconstructions."
+}

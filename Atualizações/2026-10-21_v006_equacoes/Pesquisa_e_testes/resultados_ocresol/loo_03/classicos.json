@@ -1,0 +1,177 @@
+{
+  "held_index": 2,
+  "models": [
+    {
+      "model": "Monod",
+      "parameters_normalized": [
+        0.22032868154598995,
+        0.3558749407597728
+      ],
+      "predictions_mu_h_1": [
+        0.12966131562092958,
+        0.149852792399218,
+        0.16297139448221618,
+        0.18707766549264265,
+        0.19997559946104987,
+        0.20565821402043521
+      ],
+      "evaluation": {
+        "rmse": 0.027028605517783827,
+        "mae": 0.027028605517783827
+      },
+      "train": {
+        "rmse": 0.036934734296296776,
+        "mae": 0.0333665616930912
+      },
+      "diagnostic": {
+        "finite": true,
+        "nonnegative": true,
+        "amplitude_ok": true,
+        "cap": 0.4875,
+        "domain": [
+          0,
+          5.23828125
+        ],
+        "minimum": 0.0,
+        "maximum": 0.20631236633792122,
+        "peak_x": 5.23828125,
+        "continuous_validity_proved": false
+      },
+      "failed": false,
+      "success_flag": true,
+      "boundary_indices": [],
+      "duration_seconds": 0.15088500001002103
+    },
+    {
+      "model": "Haldane",
+      "parameters_normalized": [
+        9.999999999999998,
+        41.16315665872911,
+        0.09624695987537968
+      ],
+      "predictions_mu_h_1": [
+        0.1147187235540675,
+        0.15807643159323745,
+        0.19151689371361705,
+        0.23606227885757292,
+        0.20365893774459837,
+        0.1637068936899539
+      ],
+      "evaluation": {
+        "rmse": 0.0015168937136170457,
+        "mae": 0.0015168937136170457
+      },
+      "train": {
+        "rmse": 0.015427450543686801,
+        "mae": 0.01380003888256071
+      },
+      "diagnostic": {
+        "finite": true,
+        "nonnegative": true,
+        "amplitude_ok": true,
+        "cap": 0.4875,
+        "domain": [
+          0,
+          5.23828125
+        ],
+        "minimum": 0.0,
+        "maximum": 0.23606630347741922,
+        "peak_x": 1.990546875,
+        "continuous_validity_proved": false
+      },
+      "failed": false,
+      "success_flag": true,
+      "boundary_indices": [
+        0
+      ],
+      "duration_seconds": 0.9736480999854393
+    },
+    {
+      "model": "Aiba",
+      "parameters_normalized": [
+        1.9218772118804484,
+        6.5303582524831345,
+        3.0185488019692728
+      ],
+      "predictions_mu_h_1": [
+        0.11739012912887521,
+        0.15531929143171333,
+        0.18433423076568242,
+        0.23232048521941262,
+        0.21044036026393026,
+        0.15941617885410597
+      ],
+      "evaluation": {
+        "rmse": 0.00566576923431758,
+        "mae": 0.00566576923431758
+      },
+      "train": {
+        "rmse": 0.01895461080235386,
+        "mae": 0.0178485342284951
+      },
+      "diagnostic": {
+        "finite": true,
+        "nonnegative": true,
+        "amplitude_ok": true,
+        "cap": 0.4875,
+        "domain": [
+          0,
+          5.23828125
+        ],
+        "minimum": 0.0,
+        "maximum": 0.23370993009738678,
+        "peak_x": 2.24722265625,
+        "continuous_validity_proved": false
+      },
+      "failed": false,
+      "success_flag": true,
+      "boundary_indices": [],
+      "duration_seconds": 0.29717629999504425
+    },
+    {
+      "model": "Luong",
+      "parameters_normalized": [
+        1.0644801680692726,
+        3.56713453488254,
+        20.94361667150489,
+        4.999999999999999
+      ],
+      "predictions_mu_h_1": [
+        0.11752632956240874,
+        0.15498243686674118,
+        0.18356912162172306,
+        0.23155085732152508,
+        0.21139635394989673,
+        0.1592439653923534
+      ],
+      "evaluation": {
+        "rmse": 0.0064308783782769385,
+        "mae": 0.0064308783782769385
+      },
+      "train": {
+        "rmse": 0.019377981331023898,
+        "mae": 0.018322712237317552
+      },
+      "diagnostic": {
+        "finite": true,
+        "nonnegative": true,
+        "amplitude_ok": true,
+        "cap": 0.4875,
+        "domain": [
+          0,
+          5.23828125
+        ],
+        "minimum": 0.0,
+        "maximum": 0.23326527105006573,
+        "peak_x": 2.27865234375,
+        "continuous_validity_proved": false
+      },
+      "failed": false,
+      "success_flag": true,
+      "boundary_indices": [
+        3
+      ],
+      "duration_seconds": 0.3411963999969885
+    }
+  ]
+}

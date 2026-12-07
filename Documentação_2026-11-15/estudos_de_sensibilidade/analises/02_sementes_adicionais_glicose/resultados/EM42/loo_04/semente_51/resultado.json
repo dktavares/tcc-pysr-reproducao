@@ -1,0 +1,47 @@
+{
+  "failed": false,
+  "equation_normalized_x": "x*((0.011634929219675285 + 0.8912148217411945/(x + 0.07956947271505668))**1.0341239320929003)",
+  "complexity_g": 9,
+  "loss": 8.435032133214858e-06,
+  "score": 0.2676623245335579,
+  "selected_index": 4,
+  "predictions_mu_h_1": [
+    0.5254643338922249,
+    0.7025000862528354,
+    0.7863379672700687,
+    0.8321008377697743,
+    0.8560755905451409,
+    0.9249398095412865
+  ],
+  "train": {
+    "rmse": 0.013266225082647336,
+    "mae": 0.010252446775769197,
+    "nonfinite": false
+  },
+  "diagnostic": {
+    "finite": true,
+    "nonnegative": true,
+    "amplitude_ok": true,
+    "cap": 1.8575,
+    "domain": [
+      0,
+      10.5
+    ],
+    "minimum": 0.0,
+    "maximum": 0.9292713262381674,
+    "peak_x": 10.5,
+    "continuous_validity_proved": false
+  },
+  "candidate_count": 13,
+  "admissible_count": 4,
+  "evaluation": {
+    "rmse": 0.1296491622302257,
+    "mae": 0.1296491622302257,
+    "nonfinite": false
+  },
+  "strain": "EM42",
+  "held_index": 3,
+  "held_S0_g_L": 1.0,
+  "seed": 51,
+  "duration_seconds": 4.670803700000079
+}

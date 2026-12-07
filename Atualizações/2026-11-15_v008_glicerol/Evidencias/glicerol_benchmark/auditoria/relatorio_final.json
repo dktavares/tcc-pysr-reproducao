@@ -1,0 +1,147 @@
+{
+  "status": "FALHOU",
+  "checks": 30032,
+  "divergencias": [
+    {
+      "local": "<CAMINHO_LOCAL_OMITIDO>",
+      "detalhe": "treino 1: bruto=0.02515139127822862; equação registrada=0.017169134031324428"
+    },
+    {
+      "local": "<CAMINHO_LOCAL_OMITIDO>",
+      "detalhe": "treino 2: bruto=0.03501460600132041; equação registrada=0.027032348754416225"
+    },
+    {
+      "local": "<CAMINHO_LOCAL_OMITIDO>",
+      "detalhe": "treino 3: bruto=0.04116692560277084; equação registrada=0.03318466835586664"
+    },
+    {
+      "local": "<CAMINHO_LOCAL_OMITIDO>",
+      "detalhe": "treino 4: bruto=0.04763229803186451; equação registrada=0.039650040784960316"
+    },
+    {
+      "local": "<CAMINHO_LOCAL_OMITIDO>",
+      "detalhe": "treino 5: bruto=0.04555836811786618; equação registrada=0.03757611087096198"
+    },
+    {
+      "local": "<CAMINHO_LOCAL_OMITIDO>",
+      "detalhe": "treino 6: bruto=0.03918658375389598; equação registrada=0.031204326506991783"
+    },
+    {
+      "local": "<CAMINHO_LOCAL_OMITIDO>",
+      "detalhe": "treino 7: bruto=0.03261601877831681; equação registrada=0.024633761531412612"
+    },
+    {
+      "local": "<CAMINHO_LOCAL_OMITIDO>",
+      "detalhe": "treino 8: bruto=0.026676727482913207; equação registrada=0.018694470236009016"
+    }
+  ],
+  "hashes_congelados": {
+    "dados_sha256": "c43fdff0cd3747e259742fab46b92a6e2df1f805e8eadd7966dad2628db56465",
+    "protocolo_sha256": "d38323e1b40803d5d20ae7204143d67dc362b76bd1c3656933f2fc818280f7cd",
+    "runner_sha256": "a7109f173b14931f58dc28aff5962aba3c8caa0f9b62e06f7fafe204ccf03bb1",
+    "fonte_html_sha256": "119a579f6c98b496315c67c3fc10a9bc474979d410a1c60f4fc439b75642799f",
+    "auditoria_sha256": "38b36bfb1baffe7d2e054323d58f8451dd601009c7890d999ea9cfd8b289ccb7",
+    "adendo_fonte_sha256": "fe920b820e24d4e4a2bed7aef04774be75f2ffa2f03db48c3f6ee26a7d3eef64",
+    "dados_conferidos_sha256": "18c1f046363cececb0a92f7356343a45b9e25c87a86df6fa0b0bea58471dc130"
+  },
+  "contagens": {
+    "arquivos_classicos": 9,
+    "buscas_GP": 27,
+    "familia_divisao_auditadas": 36,
+    "tentativas_auditadas": 576,
+    "candidatas_auditadas": 374
+  },
+  "selecoes_diagnostico": {
+    "principal_0_315_g_L": {
+      "classicos_limite": [
+        {
+          "loo": 1,
+          "modelo": "Luong",
+          "indices_zero_based": [
+            3
+          ]
+        },
+        {
+          "loo": 2,
+          "modelo": "Luong",
+          "indices_zero_based": [
+            3
+          ]
+        },
+        {
+          "loo": 3,
+          "modelo": "Luong",
+          "indices_zero_based": [
+            3
+          ]
+        },
+        {
+          "loo": 4,
+          "modelo": "Luong",
+          "indices_zero_based": [
+            3
+          ]
+        },
+        {
+          "loo": 7,
+          "modelo": "Luong",
+          "indices_zero_based": [
+            3
+          ]
+        }
+      ],
+      "classicos_sem_convergencia": [],
+      "pysr_negativos": []
+    },
+    "ablacao_local": {
+      "classicos_limite": [
+        {
+          "loo": 1,
+          "modelo": "Luong",
+          "indices_zero_based": [
+            3
+          ]
+        },
+        {
+          "loo": 2,
+          "modelo": "Luong",
+          "indices_zero_based": [
+            3
+          ]
+        },
+        {
+          "loo": 3,
+          "modelo": "Luong",
+          "indices_zero_based": [
+            3
+          ]
+        },
+        {
+          "loo": 4,
+          "modelo": "Luong",
+          "indices_zero_based": [
+            3
+          ]
+        },
+        {
+          "loo": 7,
+          "modelo": "Luong",
+          "indices_zero_based": [
+            3
+          ]
+        }
+      ],
+      "classicos_sem_convergencia": [],
+      "pysr_negativos": []
+    }
+  },
+  "limites": [
+    "Nenhuma busca ou ajuste foi executado; apenas arquivos arquivados foram verificados.",
+    "Dois filtros reutilizam as mesmas buscas e tentativas; não são validações independentes.",
+    "Malha finita não prova validade contínua, ausência de polos ou adequação física.",
+    "Score original usado conforme repr/status registrado; Hall of Fame arquiva perda e complexidade, não autentica o score por si só.",
+    "Reconferência numérica não demonstra veracidade biológica, identificação ou generalização.",
+    "Verificação do código e dos registros não prova isoladamente a cronologia real de acesso ao alvo reservado."
+  ],
+  "auditor_sha256": "b7b3fe27850d7917cfdc2e12d9389f0e5767813851b3d7a4dfff1f06bcd9a35f"
+}

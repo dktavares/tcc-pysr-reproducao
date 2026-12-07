@@ -1,0 +1,45 @@
+{
+  "failed": false,
+  "equation_normalized_x": "x*(0.00021331061495566018*exp(x) - 0.19483213110095002 + 1.5921092223685531/(x - 1*(-3.068643280550409)))",
+  "S_scale_mg_L": 100,
+  "complexity_g": 12,
+  "loss": 2.8649485614320475e-06,
+  "score": 0.7004404272884891,
+  "predictions_mu_h_1": [
+    0.12751093349567655,
+    0.16785284047395538,
+    0.1981832641863138,
+    0.24170712210368195,
+    0.1913119722240999,
+    0.16996220075950963
+  ],
+  "all_predictions_finite": true,
+  "diagnostic": {
+    "finite": true,
+    "nonnegative": true,
+    "amplitude_ok": true,
+    "cap": 0.4875,
+    "domain": [
+      0,
+      5.23828125
+    ],
+    "minimum": 0.0,
+    "maximum": 0.24170718031690883,
+    "peak_x": 2.0010234375,
+    "continuous_validity_proved": false
+  },
+  "evaluation": {
+    "rmse": 0.03813593349567655,
+    "mae": 0.03813593349567655
+  },
+  "train": {
+    "rmse": 0.004947455802845738,
+    "mae": 0.003563242065633737
+  },
+  "held_index": 0,
+  "seed": 44,
+  "held_S_mg_L": 50.892857142857146,
+  "extrapolation": true,
+  "duration_seconds": 13.9907226000214,
+  "protocol_sha256": "fbfd9397e624ce5f4955c981423868df266c6a14a2eb14995516d05e8abe691f"
+}

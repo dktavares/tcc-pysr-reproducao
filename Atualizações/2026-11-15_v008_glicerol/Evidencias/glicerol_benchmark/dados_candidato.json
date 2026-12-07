@@ -1,0 +1,12 @@
+{
+  "status": "proposto_aguarda_gate_e_auditoria_final",
+  "doi": "10.1016/j.btre.2016.03.008",
+  "fonte_html_relativa": "melhorias_v008_2026-11-14/glicerol_fonte/Sadhukhan_2016_original_PMC.html",
+  "fonte_html_sha256": "119a579f6c98b496315c67c3fc10a9bc474979d410a1c60f4fc439b75642799f",
+  "tabela": 1,
+  "linha": "Commercial (lab grade)",
+  "organismo": "Escherichia coli ATCC 8739",
+  "S_g_100mL": [1, 2, 3, 5, 10, 15, 20, 25, 30],
+  "mu_h_1": [0.025, 0.035, 0.038, 0.050, 0.057, 0.045, 0.041, 0.030, 0.029],
+  "nota": "Transcrição de velocidades derivadas e arredondadas; não há dispersão identificada para esta série. Não é dado bruto."
+}

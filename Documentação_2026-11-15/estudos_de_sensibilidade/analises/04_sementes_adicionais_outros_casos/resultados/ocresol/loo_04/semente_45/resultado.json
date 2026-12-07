@@ -1,0 +1,33 @@
+{
+  "failed": false,
+  "equation_normalized_x": "x*(0.18293601330017165/(x - (-1)*0.0024099894651734644/(x**8)))",
+  "S_scale_mg_L": 100,
+  "complexity_g": 10,
+  "loss": 7.538122478354733e-06,
+  "score": 0.19599590999857422,
+  "predictions_mu_h_1": [
+    0.08914085271142355,
+    0.177671741014578,
+    0.18253791846253367,
+    0.18293516082356662,
+    0.18293600765709095,
+    0.1829360130698585
+  ],
+  "all_predictions_finite": true,
+  "diagnostic": {
+    "finite": true,
+    "nonnegative": true,
+    "amplitude_ok": true,
+    "cap": 0.38181372549019604,
+    "domain": [
+      0,
+      5.23828125
+    ],
+    "minimum": 0.0,
+    "maximum": 0.18293601315170974,
+    "peak_x": 5.23828125,
+    "continuous_validity_proved": false
+  },
+  "held": 3,
+  "seed": 45
+}

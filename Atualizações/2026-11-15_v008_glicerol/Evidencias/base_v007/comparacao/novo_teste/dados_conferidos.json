@@ -1,0 +1,392 @@
+{
+  "source_name": "Popelarova et al. 2026_SOURCE_DATA.xlsx",
+  "source_sha256": "1eabd469bad2b3d91aeb625f2c7c730cad9134bd160ff22ad5472e57167558c1",
+  "source_md5": "730070991a92f377f59ba75d89726342",
+  "doi": "10.1111/1751-7915.70406",
+  "zenodo_doi": "10.5281/zenodo.20346027",
+  "sheet": "Supp. Fig. S2",
+  "sheet_xml": "xl/worksheets/sheet6.xml",
+  "S_definition": "initial glucose concentration, g/L",
+  "mu_definition": "authors tabulated growth-rate estimates, h^-1",
+  "preparation": "unweighted mean of four authors growth-rate estimates per concentration; sample SD ddof=1",
+  "limitations": [
+    "Mu values are authors rounded derived estimates, not original OD instrument readings.",
+    "Workbook also contains OD time courses; only the explicitly illustrated E.coli fitting window was independently reproduced.",
+    "No fitting windows were selected using kinetic-model errors.",
+    "Six distinct concentrations per strain; four replicates do not become 24 independent substrate levels."
+  ],
+  "points": [
+    {
+      "strain": "EM42",
+      "strain_label": "P. putida EM42",
+      "S0_g_L": 0.1,
+      "mu_replicates_h_1": [
+        0.52,
+        0.603,
+        0.454,
+        0.514
+      ],
+      "mu_mean_h_1": 0.52275,
+      "mu_sd_h_1": 0.0612392847770122,
+      "n": 4,
+      "source_cells": [
+        "F145",
+        "G145",
+        "H145",
+        "I145"
+      ],
+      "source_mean_cell": "D156",
+      "source_sd_cell": "E156"
+    },
+    {
+      "strain": "EM42",
+      "strain_label": "P. putida EM42",
+      "S0_g_L": 0.25,
+      "mu_replicates_h_1": [
+        0.714,
+        0.708,
+        0.624,
+        0.749
+      ],
+      "mu_mean_h_1": 0.69875,
+      "mu_sd_h_1": 0.05301179114121687,
+      "n": 4,
+      "source_cells": [
+        "F146",
+        "G146",
+        "H146",
+        "I146"
+      ],
+      "source_mean_cell": "D157",
+      "source_sd_cell": "E157"
+    },
+    {
+      "strain": "EM42",
+      "strain_label": "P. putida EM42",
+      "S0_g_L": 0.5,
+      "mu_replicates_h_1": [
+        0.85,
+        0.821,
+        0.749,
+        0.813
+      ],
+      "mu_mean_h_1": 0.8082499999999999,
+      "mu_sd_h_1": 0.04257835913544186,
+      "n": 4,
+      "source_cells": [
+        "F147",
+        "G147",
+        "H147",
+        "I147"
+      ],
+      "source_mean_cell": "D158",
+      "source_sd_cell": "E158"
+    },
+    {
+      "strain": "EM42",
+      "strain_label": "P. putida EM42",
+      "S0_g_L": 1.0,
+      "mu_replicates_h_1": [
+        0.972,
+        1.063,
+        0.908,
+        0.904
+      ],
+      "mu_mean_h_1": 0.96175,
+      "mu_sd_h_1": 0.07434323551384256,
+      "n": 4,
+      "source_cells": [
+        "F148",
+        "G148",
+        "H148",
+        "I148"
+      ],
+      "source_mean_cell": "D159",
+      "source_sd_cell": "E159"
+    },
+    {
+      "strain": "EM42",
+      "strain_label": "P. putida EM42",
+      "S0_g_L": 2.0,
+      "mu_replicates_h_1": [
+        0.827,
+        0.754,
+        0.82,
+        0.947
+      ],
+      "mu_mean_h_1": 0.837,
+      "mu_sd_h_1": 0.08036997781095458,
+      "n": 4,
+      "source_cells": [
+        "F149",
+        "G149",
+        "H149",
+        "I149"
+      ],
+      "source_mean_cell": "D160",
+      "source_sd_cell": "E160"
+    },
+    {
+      "strain": "EM42",
+      "strain_label": "P. putida EM42",
+      "S0_g_L": 10.0,
+      "mu_replicates_h_1": [
+        0.919,
+        0.965,
+        0.853,
+        0.978
+      ],
+      "mu_mean_h_1": 0.92875,
+      "mu_sd_h_1": 0.05648819935762394,
+      "n": 4,
+      "source_cells": [
+        "F151",
+        "G151",
+        "H151",
+        "I151"
+      ],
+      "source_mean_cell": "D162",
+      "source_sd_cell": "E162"
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "strain_label": "P. putida EM42 Δgcd ΔhexR",
+      "S0_g_L": 0.1,
+      "mu_replicates_h_1": [
+        0.284,
+        0.383,
+        0.411,
+        0.5
+      ],
+      "mu_mean_h_1": 0.39449999999999996,
+      "mu_sd_h_1": 0.08896628574915333,
+      "n": 4,
+      "source_cells": [
+        "N145",
+        "O145",
+        "P145",
+        "Q145"
+      ],
+      "source_mean_cell": "H156",
+      "source_sd_cell": "I156"
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "strain_label": "P. putida EM42 Δgcd ΔhexR",
+      "S0_g_L": 0.25,
+      "mu_replicates_h_1": [
+        0.496,
+        0.634,
+        0.543,
+        0.562
+      ],
+      "mu_mean_h_1": 0.5587500000000001,
+      "mu_sd_h_1": 0.0573258231515257,
+      "n": 4,
+      "source_cells": [
+        "N146",
+        "O146",
+        "P146",
+        "Q146"
+      ],
+      "source_mean_cell": "H157",
+      "source_sd_cell": "I157"
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "strain_label": "P. putida EM42 Δgcd ΔhexR",
+      "S0_g_L": 0.5,
+      "mu_replicates_h_1": [
+        0.624,
+        0.6,
+        0.561,
+        0.645
+      ],
+      "mu_mean_h_1": 0.6075,
+      "mu_sd_h_1": 0.03604164258188018,
+      "n": 4,
+      "source_cells": [
+        "N147",
+        "O147",
+        "P147",
+        "Q147"
+      ],
+      "source_mean_cell": "H158",
+      "source_sd_cell": "I158"
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "strain_label": "P. putida EM42 Δgcd ΔhexR",
+      "S0_g_L": 1.0,
+      "mu_replicates_h_1": [
+        0.617,
+        0.611,
+        0.581,
+        0.62
+      ],
+      "mu_mean_h_1": 0.60725,
+      "mu_sd_h_1": 0.017895530168173298,
+      "n": 4,
+      "source_cells": [
+        "N148",
+        "O148",
+        "P148",
+        "Q148"
+      ],
+      "source_mean_cell": "H159",
+      "source_sd_cell": "I159"
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "strain_label": "P. putida EM42 Δgcd ΔhexR",
+      "S0_g_L": 2.0,
+      "mu_replicates_h_1": [
+        0.533,
+        0.612,
+        0.544,
+        0.582
+      ],
+      "mu_mean_h_1": 0.56775,
+      "mu_sd_h_1": 0.03620658319514097,
+      "n": 4,
+      "source_cells": [
+        "N149",
+        "O149",
+        "P149",
+        "Q149"
+      ],
+      "source_mean_cell": "H160",
+      "source_sd_cell": "I160"
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "strain_label": "P. putida EM42 Δgcd ΔhexR",
+      "S0_g_L": 10.0,
+      "mu_replicates_h_1": [
+        0.41,
+        0.514,
+        0.524,
+        0.582
+      ],
+      "mu_mean_h_1": 0.5075,
+      "mu_sd_h_1": 0.07157979230667456,
+      "n": 4,
+      "source_cells": [
+        "N151",
+        "O151",
+        "P151",
+        "Q151"
+      ],
+      "source_mean_cell": "H162",
+      "source_sd_cell": "I162"
+    }
+  ],
+  "checks": [
+    {
+      "strain": "EM42",
+      "S0_g_L": 0.1,
+      "mean_difference": 0.0,
+      "sd_difference": 3.5388358909926865e-16
+    },
+    {
+      "strain": "EM42",
+      "S0_g_L": 0.25,
+      "mean_difference": 0.0,
+      "sd_difference": 0.0
+    },
+    {
+      "strain": "EM42",
+      "S0_g_L": 0.5,
+      "mean_difference": 0.0,
+      "sd_difference": 0.0
+    },
+    {
+      "strain": "EM42",
+      "S0_g_L": 1.0,
+      "mean_difference": 0.0,
+      "sd_difference": 1.3877787807814457e-17
+    },
+    {
+      "strain": "EM42",
+      "S0_g_L": 2.0,
+      "mean_difference": 0.0,
+      "sd_difference": 0.0
+    },
+    {
+      "strain": "EM42",
+      "S0_g_L": 10.0,
+      "mean_difference": 0.0,
+      "sd_difference": 0.0
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "S0_g_L": 0.1,
+      "mean_difference": 5.551115123125783e-17,
+      "sd_difference": 1.942890293094024e-16
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "S0_g_L": 0.25,
+      "mean_difference": 0.0,
+      "sd_difference": 6.938893903907228e-18
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "S0_g_L": 0.5,
+      "mean_difference": 0.0,
+      "sd_difference": 0.0
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "S0_g_L": 1.0,
+      "mean_difference": 0.0,
+      "sd_difference": 0.0
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "S0_g_L": 2.0,
+      "mean_difference": 0.0,
+      "sd_difference": 6.938893903907228e-18
+    },
+    {
+      "strain": "EM42_deltaDelta",
+      "S0_g_L": 10.0,
+      "mean_difference": 0.0,
+      "sd_difference": 5.689893001203927e-16
+    }
+  ],
+  "example_log_fit": [
+    {
+      "source_od_range": "CO4:CT4",
+      "mu_formula_cell": "CO13",
+      "recomputed_mu_h_1": 0.5748933923324249,
+      "cached_mu_h_1": 0.5748933923324249,
+      "rounded_table_cell": "B145",
+      "rounded_mu_h_1": 0.575
+    },
+    {
+      "source_od_range": "CO5:CT5",
+      "mu_formula_cell": "CP13",
+      "recomputed_mu_h_1": 0.31016680332351304,
+      "cached_mu_h_1": 0.31016680332351304,
+      "rounded_table_cell": "C145",
+      "rounded_mu_h_1": 0.31
+    },
+    {
+      "source_od_range": "CO6:CT6",
+      "mu_formula_cell": "CQ13",
+      "recomputed_mu_h_1": 0.42368684341932067,
+      "cached_mu_h_1": 0.42368684341932067,
+      "rounded_table_cell": "D145",
+      "rounded_mu_h_1": 0.424
+    },
+    {
+      "source_od_range": "CO7:CT7",
+      "mu_formula_cell": "CR13",
+      "recomputed_mu_h_1": 0.4129383628258464,
+      "cached_mu_h_1": 0.4129383628258464,
+      "rounded_table_cell": "E145",
+      "rounded_mu_h_1": 0.413
+    }
+  ]
+}

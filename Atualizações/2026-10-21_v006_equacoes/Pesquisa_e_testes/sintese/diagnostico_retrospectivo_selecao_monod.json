@@ -1,0 +1,266 @@
+[
+  {
+    "seed": 42,
+    "retained_monod": 2,
+    "selected_monod": 0,
+    "candidates": [
+      {
+        "complexity_g": 1,
+        "loss": 0.0194013297457872,
+        "score": 0.0,
+        "family": "other_rational",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.23399414963319826"
+      },
+      {
+        "complexity_g": 3,
+        "loss": 0.00254241559065,
+        "score": 1.0161134791395603,
+        "family": "not_rational",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.6327386706881645**x0"
+      },
+      {
+        "complexity_g": 5,
+        "loss": 8.175165247973127e-21,
+        "score": 20.139272696266445,
+        "family": "Monod",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.8000000004244522/(x0 - 1*(-0.40000000072767405))"
+      },
+      {
+        "complexity_g": 9,
+        "loss": 3.236123537176184e-22,
+        "score": 0.807327462259009,
+        "family": "Monod",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.29471501715117215/(0.5552517711645768*(((x0 + 0.40000000012362913)*0.6634715826744804)))"
+      },
+      {
+        "complexity_g": 11,
+        "loss": 9.998465193823632e-23,
+        "score": 0.5872648333766826,
+        "family": "other_rational",
+        "admissible": true,
+        "selected": true,
+        "expression_g": "-1*1.5393650964514387e-11 + 0.29471501715117215/(0.5552517711645768*(((x0 + 0.40000000012362913)*0.6634715826744804)))"
+      }
+    ]
+  },
+  {
+    "seed": 43,
+    "retained_monod": 3,
+    "selected_monod": 0,
+    "candidates": [
+      {
+        "complexity_g": 1,
+        "loss": 0.0194013297457872,
+        "score": 0.0,
+        "family": "other_rational",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.23399414968799823"
+      },
+      {
+        "complexity_g": 3,
+        "loss": 0.00254241559065,
+        "score": 1.0161134791395603,
+        "family": "not_rational",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.6327386705991289**x0"
+      },
+      {
+        "complexity_g": 5,
+        "loss": 1.0558104738024989e-21,
+        "score": 21.162668814660336,
+        "family": "Monod",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.800000000142479/(x0 + 0.400000000114464)"
+      },
+      {
+        "complexity_g": 7,
+        "loss": 5.744569641447166e-23,
+        "score": 1.455611940604397,
+        "family": "Monod",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.800000000142479/(((x0 + 0.4000000000610099)/0.9999999998663647))"
+      },
+      {
+        "complexity_g": 9,
+        "loss": 5.743322256180637e-23,
+        "score": 0.0001085826087629,
+        "family": "Monod",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.8000000001424464/(1.7503484491180539*(((x0 + 0.4000000000611278)/1.7503484488839753)))"
+      },
+      {
+        "complexity_g": 11,
+        "loss": 5.528499020037915e-23,
+        "score": 0.0190607397142347,
+        "family": "other_rational",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "-1*2.3319513761546654e-13 + 0.800000000142479/(1.7503484491178987*(((x0 + 0.40000000006101)/1.7503484488839902)))"
+      },
+      {
+        "complexity_g": 13,
+        "loss": 5.395806650422788e-23,
+        "score": 0.0121471240299301,
+        "family": "other_rational",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "-9.326722790061208e-14*x0 + 0.800000000142479/(1.7503484491178987*(((x0 + 0.4000000000610099)/1.7503484488839902)))"
+      },
+      {
+        "complexity_g": 14,
+        "loss": 4.702276281695922e-23,
+        "score": 0.1375753989563442,
+        "family": "other_rational",
+        "admissible": true,
+        "selected": true,
+        "expression_g": "x0**2*(-7.688677499989551e-14) + 0.800000000142479/(1.7503484491178987*(((x0 + 0.4000000000610099)/1.7503484488839902)))"
+      },
+      {
+        "complexity_g": 16,
+        "loss": 3.624971358471105e-23,
+        "score": 0.13010015978184,
+        "family": "other_rational",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "-3.3176265015676824e-15*77.992028371173876*x0**2 + 0.800000000142479/(1.7503484491178987*(((x0 + 0.4000000000610099)/1.7503484488839902)))"
+      },
+      {
+        "complexity_g": 17,
+        "loss": 3.2570715232176643e-23,
+        "score": 0.1070179012652549,
+        "family": "other_rational",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "-9.326722790061208e-14*(x0 + x0)/0.1600000000488079 + 0.800000000142479/(1.7503484491178987*(((x0 + 0.4000000000610099)/1.7503484488839902)))"
+      },
+      {
+        "complexity_g": 19,
+        "loss": 3.2320164486026735e-23,
+        "score": 0.0038611279787348,
+        "family": "other_rational",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "-9.326722790061208e-14*(x0 + x0)/(0.2179468941827427*0.6652687680643082) + 0.800000000142479/(1.7503484491178987*(((x0 + 0.4000000000610099)/1.7503484488839902)))"
+      },
+      {
+        "complexity_g": 21,
+        "loss": 3.2317146678915764e-23,
+        "score": 4.668831451640062e-05,
+        "family": "other_rational",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "-(-1.239648328551049e-15)*(x0/((-0.18282527091306391)*0.41483612304904643) - 0.8798717209579086)/0.012821823215583958 + 0.800000000142479/(1.7503484491178987*(((x0 + 0.4000000000610099)/1.7503484488839902)))"
+      },
+      {
+        "complexity_g": 22,
+        "loss": 3.225353687691476e-23,
+        "score": 0.0019702384758842,
+        "family": "other_rational",
+        "admissible": false,
+        "selected": false,
+        "expression_g": "-3.3176265015676824e-15*(x0**2/0.012821823215583958 - 0.6478693704068479/x0**4) + 0.800000000142479/(1.7503484491178987*(((x0 + 0.4000000000610099)/1.7503484488839902)))"
+      }
+    ]
+  },
+  {
+    "seed": 44,
+    "retained_monod": 6,
+    "selected_monod": 1,
+    "candidates": [
+      {
+        "complexity_g": 1,
+        "loss": 0.0194013297457872,
+        "score": 0.0,
+        "family": "other_rational",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.23399414962680795"
+      },
+      {
+        "complexity_g": 3,
+        "loss": 0.00254241559065,
+        "score": 1.0161134791395603,
+        "family": "not_rational",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.6327386706038165**x0"
+      },
+      {
+        "complexity_g": 5,
+        "loss": 1.065445238531546e-19,
+        "score": 18.85554168039873,
+        "family": "Monod",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.80000000163942/(x0 + 0.40000000219636506)"
+      },
+      {
+        "complexity_g": 7,
+        "loss": 3.977461619307183e-21,
+        "score": 1.6439595652009589,
+        "family": "Monod",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.80000000163942/(x0*1.000000002444891 + 0.40000000056487267)"
+      },
+      {
+        "complexity_g": 11,
+        "loss": 3.1914639913477653e-22,
+        "score": 0.6306872954372564,
+        "family": "Monod",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.80000000163942/(x0 + (x0 + 0.5688889696914534)*1.937289443806778e-9 + 0.39999999978848744)"
+      },
+      {
+        "complexity_g": 14,
+        "loss": 3.19146326741137e-22,
+        "score": 7.56117442631155e-08,
+        "family": "Monod",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.80000000163942/(x0 + (x0 + 0.56888896969145343)*1.937289443806778e-9 + 0.39999999978848744)"
+      },
+      {
+        "complexity_g": 15,
+        "loss": 4.693859714164352e-23,
+        "score": 1.91680939835622,
+        "family": "not_rational",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.80000000163942/(x0 + (x0 + (x0 + 1.2052768710021282)**0.8251593394791595)*1.222445379033519e-9 + 0.3999999993424273)"
+      },
+      {
+        "complexity_g": 17,
+        "loss": 4.7940369131492875e-25,
+        "score": 2.292026280460385,
+        "family": "Monod",
+        "admissible": true,
+        "selected": true,
+        "expression_g": "0.80000000163942/(x0 + (-0.3203596086539636*x0 + x0 + x0 + 1.2073457553557552)*1.222445379033519e-9 + 0.3999999993424273)"
+      },
+      {
+        "complexity_g": 19,
+        "loss": 4.060058792831926e-25,
+        "score": 0.083087690672468,
+        "family": "Monod",
+        "admissible": true,
+        "selected": false,
+        "expression_g": "0.80000000163942/(x0 + (x0 + x0 - 0.3203596086539636*(x0 - 1*0.014625566042773418) + 1.2014233697339791)*1.222445379033519e-9 + 0.3999999993424273)"
+      }
+    ]
+  }
+]

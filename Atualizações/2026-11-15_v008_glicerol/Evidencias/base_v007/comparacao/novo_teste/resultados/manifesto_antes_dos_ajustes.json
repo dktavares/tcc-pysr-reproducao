@@ -1,0 +1,25 @@
+{
+  "started_utc": "2026-11-14T22:28:56.786170+00:00",
+  "protocol_sha256": "c6f1647f96cc9488058a79d17c2dddc74c67d914b0374081467596ec374c08c3",
+  "script_sha256": "c9d45084978ec0b8b6bef6a6dd392b531cbd7a3e78b94783b7bdd025173a70f0",
+  "extraction_sha256": "9225fc8947ed5ae341c810746f0b2817d7a7db49790f792a257c57edda8a473f",
+  "data_sha256": "94cd2356e12e021423128711a5e72887d94dddc6f9b57b3892dab9825d00a510",
+  "workbook_sha256": "1eabd469bad2b3d91aeb625f2c7c730cad9134bd160ff22ad5472e57167558c1",
+  "python": "3.14.0",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "sympy": "1.14.0",
+    "pysr": "1.5.10",
+    "pandas": "3.0.2"
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "iterations": 80,
+  "expected_searches": 36,
+  "expected_classical_fits": 48,
+  "split": "leave one concentration group out"
+}

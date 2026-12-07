@@ -1,0 +1,16 @@
+{
+  "synthetic_searches": 84,
+  "synthetic_classical_fits": 240,
+  "synthetic_data_records": 60,
+  "synthetic_numerically_distinct_datasets": 36,
+  "ocresol_searches": 18,
+  "ocresol_classical_fits": 24,
+  "new_searches_total": 102,
+  "new_classical_fits_total": 264,
+  "execution_failures_synthetic": 0,
+  "execution_failures_ocresol": 0,
+  "max_prediction_difference": 3.3306690738754696e-16,
+  "max_metric_difference": 2.6020852139652106e-17,
+  "pre_registered_hashes_verified": true,
+  "exact_decimal_family_classification_corrections": 21
+}

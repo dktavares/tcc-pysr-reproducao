@@ -1,0 +1,75 @@
+{
+  "failed": false,
+  "case": "rhodococcus_loo_04",
+  "seed": 42,
+  "variant": "triagem_posterior",
+  "equation": "S*(5.69458230000000e-6)",
+  "predictions": [
+    0.0011389164600000001,
+    0.00170837469,
+    0.0028472911500000003,
+    0.0039862076100000005,
+    0.005125124070000001,
+    0.00740295699
+  ],
+  "S": [
+    200.0,
+    300.0,
+    500.0,
+    700.0,
+    900.0,
+    1300.0
+  ],
+  "observed": [
+    0.001,
+    0.009,
+    0.011,
+    0.013,
+    0.006,
+    0.002
+  ],
+  "test": [
+    false,
+    false,
+    false,
+    true,
+    false,
+    false
+  ],
+  "train": {
+    "sse": 0.00014961111116584307,
+    "rmse": 0.005470120860928816,
+    "mae": 0.004372216708,
+    "r2": -1.0001485449979022,
+    "mape_pct": 90.75087099999999
+  },
+  "evaluation": {
+    "sse": 8.12484532500219e-05,
+    "rmse": 0.009013792389999999,
+    "mae": 0.009013792389999999,
+    "r2": null,
+    "mape_pct": 69.33686453846153
+  },
+  "reported_training_loss": 5.194829e-11,
+  "recomputed_training_loss": 5.1948302488139954e-11,
+  "complexity_g": 1,
+  "score": 0.0,
+  "admissible_candidates": 1,
+  "total_candidates": 9,
+  "diagnostic": {
+    "domain_mg_L": [
+      0,
+      1365.0
+    ],
+    "amplitude_cap_h_1": 0.061,
+    "finite": true,
+    "min": 0.0,
+    "max": 0.0077731048395,
+    "peak_S": 1365.0,
+    "nonnegative": true,
+    "amplitude_ok": true
+  },
+  "reserved_extrapolates": false,
+  "duration_seconds": 10.471084999997402,
+  "protocol_sha256": "a9bda90effe5762323c8b8cc11b16e5ea6e17f9b55e3f233147cd8875a9334e5"
+}

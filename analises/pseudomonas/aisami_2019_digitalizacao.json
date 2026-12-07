@@ -1,0 +1,16 @@
+{
+  "fonte": "Aisami et al. (2019), Figura 3, p. 217",
+  "natureza": "velocidades estimadas pelos autores, recuperadas por digitalizacao de marcadores EXP",
+  "calibracao_recorte_px": {"x_0":168,"x_2_g_L":953,"y_0":751,"y_0_10_h_1":111},
+  "pontos": [
+    {"S_mg_L":100,"centro_y_px":257,"mu_h_1":0.0772,"uso":"treino"},
+    {"S_mg_L":200,"centro_y_px":254,"mu_h_1":0.0777,"uso":"treino"},
+    {"S_mg_L":500,"centro_y_px":325,"mu_h_1":0.0666,"uso":"avaliacao"},
+    {"S_mg_L":800,"centro_y_px":441,"mu_h_1":0.0484,"uso":"treino"},
+    {"S_mg_L":1100,"centro_y_px":499,"mu_h_1":0.0394,"uso":"treino"},
+    {"S_mg_L":1400,"centro_y_px":581,"mu_h_1":0.0266,"uso":"avaliacao"},
+    {"S_mg_L":1700,"centro_y_px":645,"mu_h_1":0.0166,"uso":"treino"}
+  ],
+  "observacao_qualitativa": {"S_mg_L":2000,"condicao":"ausencia de crescimento no ensaio, nao utilizada como zero numerico exato"},
+  "limitacoes": ["uma leitura calibrada com revisao visual, nao duas digitalizacoes independentes", "os pontos da figura nao sao dados brutos de equipamento", "nao foram recuperadas as replicas originais"]
+}

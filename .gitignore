@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.*
+*.docx
+*.pdf
+*.xlsx
+*.html
+*.pkl
+*.zip
+*.tmp
+testes_tecnicos/
+/analises/rhodococcus/resumo_rhodococcus.json
+/saida-aisami/
+/Documentação_2026-11-15/conferencia_numerica/CONFERENCIA_NUMERICA_PARCIAL.json

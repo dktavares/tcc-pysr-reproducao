@@ -1,0 +1,6 @@
+pysr==1.5.10
+numpy==2.3.5
+scipy==1.16.3
+sympy==1.14.0
+pandas==3.0.2
+matplotlib==3.10.8

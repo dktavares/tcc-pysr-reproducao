@@ -1,0 +1,156 @@
+{
+  "origem": "fechamento_2026-11-14/comparacao/novo_teste/resultados",
+  "protocolo_sha256_registrado": "c6f1647f96cc9488058a79d17c2dddc74c67d914b0374081467596ec374c08c3",
+  "n_json": 36,
+  "arquivos": [
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_01/semente_42/resultado.json",
+      "sha256": "9fcb1dd119c5d339316ff08070cd01b4ff9efa3caa79b5a524fa67197e0236ae"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_01/semente_43/resultado.json",
+      "sha256": "3b974ad6b6d66a5eb68b9d46a7a72cd679e002b1b81b634091ef7e3fcf0c39cc"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_01/semente_44/resultado.json",
+      "sha256": "ef02dedeae27e4ba9a3813496c6d80f65daf799bfd5e92e1971249be8cef1efd"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_02/semente_42/resultado.json",
+      "sha256": "2c1233b002117e92b64bfde8c1f02463f455fc07e639c98082ff5680bda7b477"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_02/semente_43/resultado.json",
+      "sha256": "a77e6aeff9b1a90f5a1e18a782a720fdc4a691d79c777c28d3a002f1e048d62a"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_02/semente_44/resultado.json",
+      "sha256": "20ae0cd3a17b35c3715e6a2e11b2c6e43b49f39551aaabcef5d30d77a654038f"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_03/semente_42/resultado.json",
+      "sha256": "1540d22d8ed19765f7c583b9634092a7dbef3c323a021fe9ce243ec925037499"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_03/semente_43/resultado.json",
+      "sha256": "9a51ee3c8136b6a051283c3811b230884c3f04080e719b8c558ba07c848071d9"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_03/semente_44/resultado.json",
+      "sha256": "ea065d0cf00d9ed1915e4ac0c07aaae36d4da031213e913109e82782eeeb9a52"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_04/semente_42/resultado.json",
+      "sha256": "352e83dff9ac59c4f01a266a6c720df6cb9d633884b537a59a2303477e568cb6"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_04/semente_43/resultado.json",
+      "sha256": "e25e2a41bd002f35f09f06184f1d61e1bd1ebca557b6616f9a97b51d2de9f14d"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_04/semente_44/resultado.json",
+      "sha256": "df7010aff83da52483c78c71dd742f98aef00fb961010892820b5d55d3d448b1"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_05/semente_42/resultado.json",
+      "sha256": "dca1f8ef080162086d51ba93d967c5789e4810824e772fbfa58fe5a4ced9be2f"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_05/semente_43/resultado.json",
+      "sha256": "1894b64a7f515a74da79d6ccfcf6097af0e57f468602c5c33eb511af7bd992ac"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_05/semente_44/resultado.json",
+      "sha256": "13cc8469907f127f865a3cb89e034ad2cf6ee202def3c237a3b5458ce5a7f67e"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_06/semente_42/resultado.json",
+      "sha256": "e31535c5909d5db2ba0869a2568598cfb1dcfd75f66f9342779e92582ba09461"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_06/semente_43/resultado.json",
+      "sha256": "f2c775b15f456cf88c0f27f388621acd2680f76963340d400bf957839f9560c6"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42/loo_06/semente_44/resultado.json",
+      "sha256": "ac1013b7c9b93305f5259511a3d0334540972bc78fbe3f4b4f212448e0b38140"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_01/semente_42/resultado.json",
+      "sha256": "1be0939513b36c3dce246588e2b794804724ba7241e02ce7c389c4ce33af91c1"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_01/semente_43/resultado.json",
+      "sha256": "88a7c9a2426aeecab8498f59c0797d3d0319544402f7ec7cb113d510a2c4927c"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_01/semente_44/resultado.json",
+      "sha256": "e5d85e5b772486b9e33eb6b7a096f7f32fb5e99c183b5fca54e801b085c95a06"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_02/semente_42/resultado.json",
+      "sha256": "83149193aea98a1e252529df2895e288dd47566934aafa88742db5f6e733176d"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_02/semente_43/resultado.json",
+      "sha256": "17f50fc4c4e24c44ca83380b9007079982dde1fff6dc286303e294daebc802dc"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_02/semente_44/resultado.json",
+      "sha256": "86a38db4a7780439f9f12199249f6eeef66a0d91b2c61db513d3cd3bb1c7eac9"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_03/semente_42/resultado.json",
+      "sha256": "8370ee962ca8cc45ac52ebcabec36c722e8eeda56555e3caf1f4d134b7b0a84d"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_03/semente_43/resultado.json",
+      "sha256": "2566c0ed5fede35545386203e58cc63310782f6d60d3a0692a3e343b7e4f10e0"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_03/semente_44/resultado.json",
+      "sha256": "71d0677c7c1156b6ad74a7bf11ba7ee5deab47ec799bb95fd517086b13ffbd69"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_04/semente_42/resultado.json",
+      "sha256": "3a6ee9482705e12afd708e7f8fbb3de038e7534a860992cb8bb7b8c0e16f0713"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_04/semente_43/resultado.json",
+      "sha256": "dca1e7b576d56993185e40f0cb33d27b5dbb5a5b8ec338de2b9a760c41004201"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_04/semente_44/resultado.json",
+      "sha256": "d8726b33d509cbcd6a497c6b604eda5f0fa0760776333c3756911b294cdf5906"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_05/semente_42/resultado.json",
+      "sha256": "beaae43999df0c6e43150142665c86f9347523af595d4475e3ca1e61d3427b48"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_05/semente_43/resultado.json",
+      "sha256": "e777dba03ae461b89008b33e0a49a3ab51ed356dc2609c5b66f31ff3e34eeae0"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_05/semente_44/resultado.json",
+      "sha256": "ac37106e8509e22a2014cb1855e4f0e9e0599cea7653681910308ec91f5799af"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_06/semente_42/resultado.json",
+      "sha256": "9fb2e95b4d5f0c6419362128b3a61b29f05fe568f74d6476fd6cba0af3537144"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_06/semente_43/resultado.json",
+      "sha256": "37fc86ae02afcdb3ce44a77ca11d48523c375a5c4a41b7e36006326f2b68b67d"
+    },
+    {
+      "origem_relativa": "fechamento_2026-11-14/comparacao/novo_teste/resultados/EM42_deltaDelta/loo_06/semente_44/resultado.json",
+      "sha256": "91ed3f460a6597432f4da6228b35c0bb9029bfeaec015c73f2f7fb2556db1c81"
+    }
+  ],
+  "verificacao": {
+    "metodo": "expressões, previsões nos 6 níveis, loss e métricas de treino/reserva recalculados",
+    "comparacoes_numericas": 612,
+    "maior_diferenca_relativa_com_piso_1e_9": 6.387888395679773e-13
+  }
+}

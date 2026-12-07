@@ -1,0 +1,3518 @@
+{
+  "held_index_zero_based": 0,
+  "held_S_g_L": 10.0,
+  "train_S_g_L": [
+    20.0,
+    30.0,
+    50.0,
+    100.0,
+    150.0,
+    200.0,
+    250.0,
+    300.0
+  ],
+  "x_all": [
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0
+  ],
+  "extrapolation": true,
+  "manifest_hashes": {
+    "dados_sha256": "c43fdff0cd3747e259742fab46b92a6e2df1f805e8eadd7966dad2628db56465",
+    "protocolo_sha256": "d38323e1b40803d5d20ae7204143d67dc362b76bd1c3656933f2fc818280f7cd",
+    "runner_sha256": "a7109f173b14931f58dc28aff5962aba3c8caa0f9b62e06f7fafe204ccf03bb1",
+    "fonte_html_sha256": "119a579f6c98b496315c67c3fc10a9bc474979d410a1c60f4fc439b75642799f",
+    "auditoria_sha256": "38b36bfb1baffe7d2e054323d58f8451dd601009c7890d999ea9cfd8b289ccb7",
+    "adendo_fonte_sha256": "fe920b820e24d4e4a2bed7aef04774be75f2ffa2f03db48c3f6ee26a7d3eef64",
+    "dados_conferidos_sha256": "18c1f046363cececb0a92f7356343a45b9e25c87a86df6fa0b0bea58471dc130"
+  },
+  "models": [
+    {
+      "model": "Monod",
+      "coefficient_count": 2,
+      "bounds": {
+        "lower": [
+          1e-05,
+          0.0001
+        ],
+        "upper": [
+          10.0,
+          100.0
+        ]
+      },
+      "attempts": [
+        {
+          "initialization": 0,
+          "parameters": [
+            0.04109165092895316,
+            0.007009880354427971
+          ],
+          "sse_train_h_2": 0.0006599891432467581,
+          "success_flag": true,
+          "nfev": 8,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100041030333131,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100041030333131,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.006611699995119125
+        },
+        {
+          "initialization": 1,
+          "parameters": [
+            0.041091763767794554,
+            0.007011612731160598
+          ],
+          "sse_train_h_2": 0.000659989143235062,
+          "success_flag": true,
+          "nfev": 12,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.041000500393020056,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100050039302006,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.005042100005084649
+        },
+        {
+          "initialization": 2,
+          "parameters": [
+            0.04109187308646155,
+            0.007013290772039689
+          ],
+          "sse_train_h_2": 0.000659989143433734,
+          "success_flag": true,
+          "nfev": 19,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100058767592321,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100058767592322,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.005407999997260049
+        },
+        {
+          "initialization": 3,
+          "parameters": [
+            0.0410915960475988,
+            0.007009037659189349
+          ],
+          "sse_train_h_2": 0.0006599891433320783,
+          "success_flag": true,
+          "nfev": 21,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100036648799407,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.041000366487994065,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.006267799995839596
+        },
+        {
+          "initialization": 4,
+          "parameters": [
+            0.04109157294931339,
+            0.007008682976515371
+          ],
+          "sse_train_h_2": 0.0006599891433835736,
+          "success_flag": true,
+          "nfev": 15,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100034804728476,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100034804728475,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.004562599991913885
+        },
+        {
+          "initialization": 5,
+          "parameters": [
+            0.041091654864723506,
+            0.007009940789349611
+          ],
+          "sse_train_h_2": 0.0006599891432426417,
+          "success_flag": true,
+          "nfev": 11,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.041000413445488035,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100041344548804,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.0033598000009078532
+        },
+        {
+          "initialization": 6,
+          "parameters": [
+            0.04109161129114613,
+            0.007009271734870202
+          ],
+          "sse_train_h_2": 0.0006599891433031507,
+          "success_flag": true,
+          "nfev": 18,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.041000378657735134,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.041000378657735134,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.005300100019667298
+        },
+        {
+          "initialization": 7,
+          "parameters": [
+            0.0410915917888189,
+            0.007008972289109226
+          ],
+          "sse_train_h_2": 0.0006599891433408747,
+          "success_flag": true,
+          "nfev": 13,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100036308763648,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100036308763647,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.0037486999935936183
+        },
+        {
+          "initialization": 8,
+          "parameters": [
+            0.0410915329596578,
+            0.007008068895967621
+          ],
+          "sse_train_h_2": 0.000659989143494561,
+          "success_flag": true,
+          "nfev": 7,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.041000316121519366,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.041000316121519366,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.0022629000013694167
+        },
+        {
+          "initialization": 9,
+          "parameters": [
+            0.041091578200544335,
+            0.007008763592838321
+          ],
+          "sse_train_h_2": 0.0006599891433710584,
+          "success_flag": true,
+          "nfev": 6,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100035223988641,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100035223988641,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.001994499994907528
+        },
+        {
+          "initialization": 10,
+          "parameters": [
+            0.04109179982262108,
+            0.0070121662241730024
+          ],
+          "sse_train_h_2": 0.000659989143277753,
+          "success_flag": true,
+          "nfev": 19,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.041000529179482804,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.0410005291794828,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.0053755999833811074
+        },
+        {
+          "initialization": 11,
+          "parameters": [
+            0.04109158641120028,
+            0.00700888970400196
+          ],
+          "sse_train_h_2": 0.0006599891433524368,
+          "success_flag": true,
+          "nfev": 14,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.041000358794497066,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100035879449706,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.004140800010645762
+        },
+        {
+          "initialization": 12,
+          "parameters": [
+            0.041091839092469835,
+            0.0070127690016274155
+          ],
+          "sse_train_h_2": 0.0006599891433498211,
+          "success_flag": true,
+          "nfev": 20,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.041000560533752235,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.041000560533752235,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.005759399995440617
+        },
+        {
+          "initialization": 13,
+          "parameters": [
+            0.04109163249472665,
+            0.007009597318015921
+          ],
+          "sse_train_h_2": 0.0006599891432696014,
+          "success_flag": true,
+          "nfev": 15,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100039558585801,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100039558585801,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.004142799996770918
+        },
+        {
+          "initialization": 14,
+          "parameters": [
+            0.0410915749657263,
+            0.00700871395327442
+          ],
+          "sse_train_h_2": 0.0006599891433787078,
+          "success_flag": true,
+          "nfev": 8,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100034965692325,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100034965692324,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.008304999995743856
+        },
+        {
+          "initialization": 15,
+          "parameters": [
+            0.04109153457113831,
+            0.00700809364365924
+          ],
+          "sse_train_h_2": 0.0006599891434895526,
+          "success_flag": true,
+          "nfev": 14,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.04100031740802238,
+              "peak_x_grid": 3.15,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.041000317408022374,
+              "peak_x_grid": 3.1500000000000004,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.006079900020267814
+        }
+      ],
+      "selections": {
+        "principal_0_315_g_L": {
+          "failed": false,
+          "selected_initialization": 1,
+          "parameters": [
+            0.041091763767794554,
+            0.007011612731160598
+          ],
+          "sse_train_h_2": 0.000659989143235062,
+          "success_flag": true,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "admissible": true,
+            "finite": true,
+            "nonnegative": true,
+            "amplitude_ok": true,
+            "cap_h_1": 0.114,
+            "domain_x": [
+              0.0,
+              3.15
+            ],
+            "minimum_h_1": 0.0,
+            "maximum_h_1": 0.041000500393020056,
+            "peak_x_grid": 3.15,
+            "continuous_validity_proved": false
+          },
+          "train": {
+            "complete": true,
+            "n_total": 8,
+            "n_finite": 8,
+            "n_negative": 0,
+            "rmse_h_1": 0.009082876356330231,
+            "mae_h_1": 0.007456014533701715
+          },
+          "predictions_mu_h_1": [
+            0.038399350050939925,
+            0.0396999600415259,
+            0.04015329915592853,
+            0.04052349367940728,
+            0.04080565035029514,
+            0.04090057775997213,
+            0.040948207282046054,
+            0.040976838279409504,
+            0.04099594786447038
+          ],
+          "prediction_status": [
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite"
+          ]
+        },
+        "ablacao_local": {
+          "failed": false,
+          "selected_initialization": 1,
+          "parameters": [
+            0.041091763767794554,
+            0.007011612731160598
+          ],
+          "sse_train_h_2": 0.000659989143235062,
+          "success_flag": true,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "admissible": true,
+            "finite": true,
+            "nonnegative": true,
+            "amplitude_ok": true,
+            "cap_h_1": 0.114,
+            "domain_x": [
+              0.0,
+              3.1500000000000004
+            ],
+            "minimum_h_1": 0.0,
+            "maximum_h_1": 0.04100050039302006,
+            "peak_x_grid": 3.1500000000000004,
+            "continuous_validity_proved": false
+          },
+          "train": {
+            "complete": true,
+            "n_total": 8,
+            "n_finite": 8,
+            "n_negative": 0,
+            "rmse_h_1": 0.009082876356330231,
+            "mae_h_1": 0.007456014533701715
+          },
+          "predictions_mu_h_1": [
+            0.038399350050939925,
+            0.0396999600415259,
+            0.04015329915592853,
+            0.04052349367940728,
+            0.04080565035029514,
+            0.04090057775997213,
+            0.040948207282046054,
+            0.040976838279409504,
+            0.04099594786447038
+          ],
+          "prediction_status": [
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite"
+          ]
+        }
+      },
+      "duration_seconds": 0.07890480000060052
+    },
+    {
+      "model": "Haldane",
+      "coefficient_count": 3,
+      "bounds": {
+        "lower": [
+          1e-05,
+          0.0001,
+          0.0001
+        ],
+        "upper": [
+          10.0,
+          100.0,
+          100.0
+        ]
+      },
+      "attempts": [
+        {
+          "initialization": 0,
+          "parameters": [
+            0.29687835682774316,
+            1.6151226103522478,
+            0.3434275494062085
+          ],
+          "sse_train_h_2": 5.847186094862991e-05,
+          "success_flag": true,
+          "nfev": 48,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.0556237661294944,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.0556237661294944,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.018405200011329725
+        },
+        {
+          "initialization": 1,
+          "parameters": [
+            0.29687628366701185,
+            1.6151088907217996,
+            0.34343029362317157
+          ],
+          "sse_train_h_2": 5.84718609503397e-05,
+          "success_flag": true,
+          "nfev": 40,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.055623750273712504,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.055623750273712504,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.013051799993263558
+        },
+        {
+          "initialization": 2,
+          "parameters": [
+            0.29687852169785356,
+            1.615123765422193,
+            0.34342734167873246
+          ],
+          "sse_train_h_2": 5.8471860948528754e-05,
+          "success_flag": true,
+          "nfev": 62,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562376718673427,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562376718673427,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.016821700002765283
+        },
+        {
+          "initialization": 3,
+          "parameters": [
+            0.29688236963172154,
+            1.6151495135591545,
+            0.3434222899962317
+          ],
+          "sse_train_h_2": 5.847186095008361e-05,
+          "success_flag": true,
+          "nfev": 51,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562379539154623,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562379539154623,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.013792000012472272
+        },
+        {
+          "initialization": 4,
+          "parameters": [
+            0.2968782618139036,
+            1.6151219381139668,
+            0.34342766807704034
+          ],
+          "sse_train_h_2": 5.847186094870452e-05,
+          "success_flag": true,
+          "nfev": 62,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562376554365418,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562376554365418,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.0170368000108283
+        },
+        {
+          "initialization": 5,
+          "parameters": [
+            0.2968826836814086,
+            1.6151516177994119,
+            0.3434218778740701
+          ],
+          "sse_train_h_2": 5.847186095048644e-05,
+          "success_flag": true,
+          "nfev": 35,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562379766512087,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562379766512087,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.010478999989572912
+        },
+        {
+          "initialization": 6,
+          "parameters": [
+            0.29687814549560787,
+            1.615121137204865,
+            0.34342781688541263
+          ],
+          "sse_train_h_2": 5.847186094879037e-05,
+          "success_flag": true,
+          "nfev": 53,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.055623764750097865,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.055623764750097865,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.014917399996193126
+        },
+        {
+          "initialization": 7,
+          "parameters": [
+            0.2968807447446651,
+            1.6151386495372388,
+            0.34342442539833934
+          ],
+          "sse_train_h_2": 5.8471860948679566e-05,
+          "success_flag": true,
+          "nfev": 18,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.055623783504782295,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.055623783504782295,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.005176200007554144
+        },
+        {
+          "initialization": 8,
+          "parameters": [
+            0.29688413115456186,
+            1.615161291665893,
+            0.3434199738901506
+          ],
+          "sse_train_h_2": 5.847186095282812e-05,
+          "success_flag": true,
+          "nfev": 71,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562380819325179,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562380819325179,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.01958839999861084
+        },
+        {
+          "initialization": 9,
+          "parameters": [
+            0.296880758124542,
+            1.6151387425398407,
+            0.34342440837599175
+          ],
+          "sse_train_h_2": 5.847186094868896e-05,
+          "success_flag": true,
+          "nfev": 18,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562378359003303,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562378359003303,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.005147999996552244
+        },
+        {
+          "initialization": 10,
+          "parameters": [
+            0.2968744640775339,
+            1.615096232838008,
+            0.34343259431930423
+          ],
+          "sse_train_h_2": 5.8471860954726474e-05,
+          "success_flag": true,
+          "nfev": 49,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562373787590899,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562373787590899,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.013613299990538508
+        },
+        {
+          "initialization": 11,
+          "parameters": [
+            0.2968809232067412,
+            1.6151398565555548,
+            0.34342419305819083
+          ],
+          "sse_train_h_2": 5.847186094879056e-05,
+          "success_flag": true,
+          "nfev": 72,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.055623784761398516,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.055623784761398516,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.019504900003084913
+        },
+        {
+          "initialization": 12,
+          "parameters": [
+            0.296878656855303,
+            1.6151246143498619,
+            0.3434271552631351
+          ],
+          "sse_train_h_2": 5.847186094850231e-05,
+          "success_flag": true,
+          "nfev": 62,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562376836262116,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562376836262116,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.017319000005954877
+        },
+        {
+          "initialization": 13,
+          "parameters": [
+            0.29687772372747206,
+            1.6151183022711468,
+            0.3434283679175568
+          ],
+          "sse_train_h_2": 5.847186094909906e-05,
+          "success_flag": true,
+          "nfev": 48,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562376165934271,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05562376165934271,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.01363949998631142
+        },
+        {
+          "initialization": 14,
+          "parameters": [
+            0.2968785972266893,
+            1.615124263331613,
+            0.34342724134581953
+          ],
+          "sse_train_h_2": 5.8471860948502814e-05,
+          "success_flag": true,
+          "nfev": 53,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.0556237677677301,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.0556237677677301,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.014025799988303334
+        },
+        {
+          "initialization": 15,
+          "parameters": [
+            0.2968784548316756,
+            1.6151233252917225,
+            0.3434274305399813
+          ],
+          "sse_train_h_2": 5.8471860948553216e-05,
+          "success_flag": true,
+          "nfev": 46,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.055623766665330414,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.055623766665330414,
+              "peak_x_grid": 0.744975,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.012730699992971495
+        }
+      ],
+      "selections": {
+        "principal_0_315_g_L": {
+          "failed": false,
+          "selected_initialization": 12,
+          "parameters": [
+            0.296878656855303,
+            1.6151246143498619,
+            0.3434271552631351
+          ],
+          "sse_train_h_2": 5.847186094850231e-05,
+          "success_flag": true,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "admissible": true,
+            "finite": true,
+            "nonnegative": true,
+            "amplitude_ok": true,
+            "cap_h_1": 0.114,
+            "domain_x": [
+              0.0,
+              3.15
+            ],
+            "minimum_h_1": 0.0,
+            "maximum_h_1": 0.05562376836262116,
+            "peak_x_grid": 0.744975,
+            "continuous_validity_proved": false
+          },
+          "train": {
+            "complete": true,
+            "n_total": 8,
+            "n_finite": 8,
+            "n_negative": 0,
+            "rmse_h_1": 0.0027035130143135597,
+            "mae_h_1": 0.0023991478205507
+          },
+          "predictions_mu_h_1": [
+            0.01702048847754089,
+            0.030739181975227625,
+            0.040907610780850485,
+            0.05221072738014272,
+            0.05371473282615694,
+            0.04606706486801716,
+            0.038903203611800816,
+            0.033261426914955254,
+            0.028896528966374648
+          ],
+          "prediction_status": [
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite"
+          ]
+        },
+        "ablacao_local": {
+          "failed": false,
+          "selected_initialization": 12,
+          "parameters": [
+            0.296878656855303,
+            1.6151246143498619,
+            0.3434271552631351
+          ],
+          "sse_train_h_2": 5.847186094850231e-05,
+          "success_flag": true,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "admissible": true,
+            "finite": true,
+            "nonnegative": true,
+            "amplitude_ok": true,
+            "cap_h_1": 0.114,
+            "domain_x": [
+              0.0,
+              3.1500000000000004
+            ],
+            "minimum_h_1": 0.0,
+            "maximum_h_1": 0.05562376836262116,
+            "peak_x_grid": 0.744975,
+            "continuous_validity_proved": false
+          },
+          "train": {
+            "complete": true,
+            "n_total": 8,
+            "n_finite": 8,
+            "n_negative": 0,
+            "rmse_h_1": 0.0027035130143135597,
+            "mae_h_1": 0.0023991478205507
+          },
+          "predictions_mu_h_1": [
+            0.01702048847754089,
+            0.030739181975227625,
+            0.040907610780850485,
+            0.05221072738014272,
+            0.05371473282615694,
+            0.04606706486801716,
+            0.038903203611800816,
+            0.033261426914955254,
+            0.028896528966374648
+          ],
+          "prediction_status": [
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite"
+          ]
+        }
+      },
+      "duration_seconds": 0.22563369999988936
+    },
+    {
+      "model": "Aiba",
+      "coefficient_count": 3,
+      "bounds": {
+        "lower": [
+          1e-05,
+          0.0001,
+          0.0001
+        ],
+        "upper": [
+          10.0,
+          100.0,
+          100.0
+        ]
+      },
+      "attempts": [
+        {
+          "initialization": 0,
+          "parameters": [
+            0.1374396464892574,
+            0.5670015735042555,
+            2.0349773957538964
+          ],
+          "sse_train_h_2": 4.9385367860859614e-05,
+          "success_flag": true,
+          "nfev": 13,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430754024946502,
+              "peak_x_grid": 0.826875,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.054307540249465006,
+              "peak_x_grid": 0.8268750000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.004099299985682592
+        },
+        {
+          "initialization": 1,
+          "parameters": [
+            0.13743966999454693,
+            0.5670017160663255,
+            2.034977150240807
+          ],
+          "sse_train_h_2": 4.938536786089365e-05,
+          "success_flag": true,
+          "nfev": 11,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430754132055785,
+              "peak_x_grid": 0.826875,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430754132055785,
+              "peak_x_grid": 0.8268750000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.003464900015387684
+        },
+        {
+          "initialization": 2,
+          "parameters": [
+            0.1374394305332716,
+            0.5670002757544284,
+            2.0349796785182654
+          ],
+          "sse_train_h_2": 4.938536786099296e-05,
+          "success_flag": true,
+          "nfev": 21,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430753023321278,
+              "peak_x_grid": 0.826875,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430753023321278,
+              "peak_x_grid": 0.8268750000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.006253300001844764
+        },
+        {
+          "initialization": 3,
+          "parameters": [
+            0.3688401686611542,
+            5.204581715679104,
+            0.0005870590616328633
+          ],
+          "sse_train_h_2": 0.013865000000000002,
+          "success_flag": true,
+          "nfev": 1,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 7.6286593557529254e-06,
+              "peak_x_grid": 0.001575,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 7.628659355752924e-06,
+              "peak_x_grid": 0.0015750000000000002,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.0005206000059843063
+        },
+        {
+          "initialization": 4,
+          "parameters": [
+            0.13743955339280692,
+            0.5670010144232789,
+            2.0349783815827616
+          ],
+          "sse_train_h_2": 4.938536786081791e-05,
+          "success_flag": true,
+          "nfev": 21,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430753593632041,
+              "peak_x_grid": 0.826875,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430753593632041,
+              "peak_x_grid": 0.8268750000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.006322999979602173
+        },
+        {
+          "initialization": 5,
+          "parameters": [
+            0.13743974009309964,
+            0.5670021364928948,
+            2.0349764058857924
+          ],
+          "sse_train_h_2": 4.9385367861053375e-05,
+          "success_flag": true,
+          "nfev": 28,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430754456702368,
+              "peak_x_grid": 0.826875,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430754456702367,
+              "peak_x_grid": 0.8268750000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.008373399992706254
+        },
+        {
+          "initialization": 6,
+          "parameters": [
+            0.0002309044648709163,
+            0.21257330366628935,
+            0.00024149243836288066
+          ],
+          "sse_train_h_2": 0.013865000000000002,
+          "success_flag": true,
+          "nfev": 1,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 2.4977803603353663e-09,
+              "peak_x_grid": 0.001575,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 2.4977803603353646e-09,
+              "peak_x_grid": 0.0015750000000000002,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.0005090000049676746
+        },
+        {
+          "initialization": 7,
+          "parameters": [
+            0.13743958693047575,
+            0.5670012157358041,
+            2.03497802626281
+          ],
+          "sse_train_h_2": 4.9385367860815637e-05,
+          "success_flag": true,
+          "nfev": 20,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430753749186137,
+              "peak_x_grid": 0.826875,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430753749186137,
+              "peak_x_grid": 0.8268750000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.005847199994605035
+        },
+        {
+          "initialization": 8,
+          "parameters": [
+            0.13743960510086095,
+            0.5670013253995787,
+            2.034977835265291
+          ],
+          "sse_train_h_2": 4.938536786082248e-05,
+          "success_flag": true,
+          "nfev": 41,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430753832786011,
+              "peak_x_grid": 0.826875,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430753832786011,
+              "peak_x_grid": 0.8268750000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.012203200021758676
+        },
+        {
+          "initialization": 9,
+          "parameters": [
+            0.13743943727025074,
+            0.5670003153476588,
+            2.034979605136681
+          ],
+          "sse_train_h_2": 4.9385367860976044e-05,
+          "success_flag": true,
+          "nfev": 15,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430753055690325,
+              "peak_x_grid": 0.826875,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430753055690325,
+              "peak_x_grid": 0.8268750000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.004645200009690598
+        },
+        {
+          "initialization": 10,
+          "parameters": [
+            0.1374395304695628,
+            0.5670008763741697,
+            2.0349786230493083
+          ],
+          "sse_train_h_2": 4.938536786083075e-05,
+          "success_flag": true,
+          "nfev": 21,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.054307534875495826,
+              "peak_x_grid": 0.826875,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430753487549581,
+              "peak_x_grid": 0.8268750000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.006465599988587201
+        },
+        {
+          "initialization": 11,
+          "parameters": [
+            0.13743952095216003,
+            0.5670008192150292,
+            2.0349787236577637
+          ],
+          "sse_train_h_2": 4.938536786083877e-05,
+          "success_flag": true,
+          "nfev": 14,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.0543075344327937,
+              "peak_x_grid": 0.826875,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430753443279371,
+              "peak_x_grid": 0.8268750000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.004505099990637973
+        },
+        {
+          "initialization": 12,
+          "parameters": [
+            0.001670160607628391,
+            0.06566513896063257,
+            0.0013703394308082898
+          ],
+          "sse_train_h_2": 0.013865000000000002,
+          "success_flag": true,
+          "nfev": 1,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 1.2395204901377672e-05,
+              "peak_x_grid": 0.001575,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 1.239520490137767e-05,
+              "peak_x_grid": 0.0015750000000000002,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.0004943999811075628
+        },
+        {
+          "initialization": 13,
+          "parameters": [
+            6.0190649820958536e-05,
+            0.07148740910473983,
+            0.002298561320787309
+          ],
+          "sse_train_h_2": 0.013865000000000002,
+          "success_flag": true,
+          "nfev": 1,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 6.539313396829647e-07,
+              "peak_x_grid": 0.001575,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 6.539313396829646e-07,
+              "peak_x_grid": 0.0015750000000000002,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.0005051000043749809
+        },
+        {
+          "initialization": 14,
+          "parameters": [
+            0.1374395391237629,
+            0.5670009287269259,
+            2.034978532528173
+          ],
+          "sse_train_h_2": 4.9385367860824906e-05,
+          "success_flag": true,
+          "nfev": 16,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.054307535273762426,
+              "peak_x_grid": 0.826875,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.054307535273762426,
+              "peak_x_grid": 0.8268750000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.004660699982196093
+        },
+        {
+          "initialization": 15,
+          "parameters": [
+            0.13743954429305802,
+            0.5670009598516093,
+            2.0349784780098394
+          ],
+          "sse_train_h_2": 4.9385367860821844e-05,
+          "success_flag": true,
+          "nfev": 12,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.054307535512496015,
+              "peak_x_grid": 0.826875,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05430753551249602,
+              "peak_x_grid": 0.8268750000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.0037530999979935586
+        }
+      ],
+      "selections": {
+        "principal_0_315_g_L": {
+          "failed": false,
+          "selected_initialization": 7,
+          "parameters": [
+            0.13743958693047575,
+            0.5670012157358041,
+            2.03497802626281
+          ],
+          "sse_train_h_2": 4.9385367860815637e-05,
+          "success_flag": true,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "admissible": true,
+            "finite": true,
+            "nonnegative": true,
+            "amplitude_ok": true,
+            "cap_h_1": 0.114,
+            "domain_x": [
+              0.0,
+              3.15
+            ],
+            "minimum_h_1": 0.0,
+            "maximum_h_1": 0.05430753749186137,
+            "peak_x_grid": 0.826875,
+            "continuous_validity_proved": false
+          },
+          "train": {
+            "complete": true,
+            "n_total": 8,
+            "n_finite": 8,
+            "n_negative": 0,
+            "rmse_h_1": 0.002484586682448804,
+            "mae_h_1": 0.0022811030905028422
+          },
+          "predictions_mu_h_1": [
+            0.019617503244437916,
+            0.03248350017175424,
+            0.04103826028122844,
+            0.050374357292601264,
+            0.05365715990591645,
+            0.0477243617339295,
+            0.04007616075889405,
+            0.032794486581815954,
+            0.026465820328987692
+          ],
+          "prediction_status": [
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite"
+          ]
+        },
+        "ablacao_local": {
+          "failed": false,
+          "selected_initialization": 7,
+          "parameters": [
+            0.13743958693047575,
+            0.5670012157358041,
+            2.03497802626281
+          ],
+          "sse_train_h_2": 4.9385367860815637e-05,
+          "success_flag": true,
+          "boundary_indices_zero_based": [],
+          "diagnostic": {
+            "admissible": true,
+            "finite": true,
+            "nonnegative": true,
+            "amplitude_ok": true,
+            "cap_h_1": 0.114,
+            "domain_x": [
+              0.0,
+              3.1500000000000004
+            ],
+            "minimum_h_1": 0.0,
+            "maximum_h_1": 0.05430753749186137,
+            "peak_x_grid": 0.8268750000000001,
+            "continuous_validity_proved": false
+          },
+          "train": {
+            "complete": true,
+            "n_total": 8,
+            "n_finite": 8,
+            "n_negative": 0,
+            "rmse_h_1": 0.002484586682448804,
+            "mae_h_1": 0.0022811030905028422
+          },
+          "predictions_mu_h_1": [
+            0.019617503244437916,
+            0.03248350017175424,
+            0.04103826028122844,
+            0.050374357292601264,
+            0.05365715990591645,
+            0.0477243617339295,
+            0.04007616075889405,
+            0.032794486581815954,
+            0.026465820328987692
+          ],
+          "prediction_status": [
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite"
+          ]
+        }
+      },
+      "duration_seconds": 0.07297139998991042
+    },
+    {
+      "model": "Luong",
+      "coefficient_count": 4,
+      "bounds": {
+        "lower": [
+          1e-05,
+          0.0001,
+          3.0000029999999995,
+          0.05
+        ],
+        "upper": [
+          10.0,
+          100.0,
+          100.0,
+          5.0
+        ]
+      },
+      "attempts": [
+        {
+          "initialization": 0,
+          "parameters": [
+            0.11886286737911711,
+            0.4687709829956235,
+            12.534464736231486,
+            4.999999999999999
+          ],
+          "sse_train_h_2": 5.249351676243707e-05,
+          "success_flag": true,
+          "nfev": 13,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05393054710684525,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05393054710684526,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.005202400003327057
+        },
+        {
+          "initialization": 1,
+          "parameters": [
+            0.11886287175907405,
+            0.4687710075449537,
+            12.534464329859258,
+            4.999999999999999
+          ],
+          "sse_train_h_2": 5.249351676243746e-05,
+          "success_flag": true,
+          "nfev": 14,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05393054745462879,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.0539305474546288,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.005334699992090464
+        },
+        {
+          "initialization": 2,
+          "parameters": [
+            0.11886288687460014,
+            0.4687711000614227,
+            12.53446305903786,
+            4.999999999999999
+          ],
+          "sse_train_h_2": 5.2493516762446304e-05,
+          "success_flag": true,
+          "nfev": 39,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05393054853592877,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.053930548535928755,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.01590059997397475
+        },
+        {
+          "initialization": 3,
+          "parameters": [
+            0.11886286756644261,
+            0.46877098322026267,
+            12.534464704964627,
+            4.999999999999994
+          ],
+          "sse_train_h_2": 5.249351676243689e-05,
+          "success_flag": true,
+          "nfev": 16,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05393054713438158,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.053930547134381564,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.005703300004824996
+        },
+        {
+          "initialization": 4,
+          "parameters": [
+            0.11886287355229985,
+            0.4687710187792991,
+            12.534464183400338,
+            4.999999999999999
+          ],
+          "sse_train_h_2": 5.2493516762437746e-05,
+          "success_flag": true,
+          "nfev": 30,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.053930547578865715,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.053930547578865694,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.011519199993927032
+        },
+        {
+          "initialization": 5,
+          "parameters": [
+            0.11886286405509965,
+            0.4687709605953884,
+            12.534464977907481,
+            4.999999999993507
+          ],
+          "sse_train_h_2": 5.249351676244184e-05,
+          "success_flag": true,
+          "nfev": 18,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.053930546895672817,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.0539305468956728,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.006221800023922697
+        },
+        {
+          "initialization": 6,
+          "parameters": [
+            0.11886286243877978,
+            0.4687709523156176,
+            12.534465141556405,
+            4.999999999897916
+          ],
+          "sse_train_h_2": 5.249351676251181e-05,
+          "success_flag": true,
+          "nfev": 13,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.053930546756605156,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.053930546756605156,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.00490120000904426
+        },
+        {
+          "initialization": 7,
+          "parameters": [
+            0.11886286910956669,
+            0.46877099310481274,
+            12.53446458331421,
+            4.999999999999821
+          ],
+          "sse_train_h_2": 5.2493516762436906e-05,
+          "success_flag": true,
+          "nfev": 16,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.053930547239085816,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.053930547239085816,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.005843999999342486
+        },
+        {
+          "initialization": 8,
+          "parameters": [
+            0.11886287719156269,
+            0.46877104033648537,
+            12.534463867200952,
+            4.999999999999966
+          ],
+          "sse_train_h_2": 5.2493516762439745e-05,
+          "success_flag": true,
+          "nfev": 13,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.053930547853042514,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05393054785304253,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.0053632000053767115
+        },
+        {
+          "initialization": 9,
+          "parameters": [
+            0.11886286524450278,
+            0.46877096921260586,
+            12.534464902205155,
+            4.99999999998682
+          ],
+          "sse_train_h_2": 5.249351676244678e-05,
+          "success_flag": true,
+          "nfev": 21,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.0539305469630287,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.0539305469630287,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.007447500014677644
+        },
+        {
+          "initialization": 10,
+          "parameters": [
+            0.11886286448256696,
+            0.4687709630644838,
+            12.534464939524753,
+            4.999999999999893
+          ],
+          "sse_train_h_2": 5.249351676243717e-05,
+          "success_flag": true,
+          "nfev": 21,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05393054692854028,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05393054692854028,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.007244800013722852
+        },
+        {
+          "initialization": 11,
+          "parameters": [
+            0.1188628714774401,
+            0.4687710051489688,
+            12.534464341621675,
+            4.999999999999964
+          ],
+          "sse_train_h_2": 5.249351676243715e-05,
+          "success_flag": true,
+          "nfev": 30,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05393054744386298,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05393054744386298,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.012114399985875934
+        },
+        {
+          "initialization": 12,
+          "parameters": [
+            0.11886287292889541,
+            0.4687710153391191,
+            12.534464244276595,
+            4.999999999999961
+          ],
+          "sse_train_h_2": 5.2493516762437766e-05,
+          "success_flag": true,
+          "nfev": 26,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.053930547531818564,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.053930547531818564,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.010404000000562519
+        },
+        {
+          "initialization": 13,
+          "parameters": [
+            0.11886286428617741,
+            0.4687709630948401,
+            12.534464978510137,
+            4.999999999996186
+          ],
+          "sse_train_h_2": 5.2493516762439914e-05,
+          "success_flag": true,
+          "nfev": 19,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05393054689827586,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05393054689827586,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.006202299991855398
+        },
+        {
+          "initialization": 14,
+          "parameters": [
+            0.11886286928035525,
+            0.46877099262693966,
+            12.53446454178859,
+            4.999999999999999
+          ],
+          "sse_train_h_2": 5.2493516762436716e-05,
+          "success_flag": true,
+          "nfev": 34,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05393054727230338,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.053930547272303384,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.012466399988625199
+        },
+        {
+          "initialization": 15,
+          "parameters": [
+            0.1188628672124754,
+            0.46877098127537153,
+            12.534464737481143,
+            4.999999999999607
+          ],
+          "sse_train_h_2": 5.249351676243727e-05,
+          "success_flag": true,
+          "nfev": 18,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "principal_0_315_g_L": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.15
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05393054710416414,
+              "peak_x_grid": 0.8379,
+              "continuous_validity_proved": false
+            },
+            "ablacao_local": {
+              "admissible": true,
+              "finite": true,
+              "nonnegative": true,
+              "amplitude_ok": true,
+              "cap_h_1": 0.114,
+              "domain_x": [
+                0.0,
+                3.1500000000000004
+              ],
+              "minimum_h_1": 0.0,
+              "maximum_h_1": 0.05393054710416415,
+              "peak_x_grid": 0.8379000000000001,
+              "continuous_validity_proved": false
+            }
+          },
+          "duration_seconds": 0.006355299992719665
+        }
+      ],
+      "selections": {
+        "principal_0_315_g_L": {
+          "failed": false,
+          "selected_initialization": 14,
+          "parameters": [
+            0.11886286928035525,
+            0.46877099262693966,
+            12.53446454178859,
+            4.999999999999999
+          ],
+          "sse_train_h_2": 5.2493516762436716e-05,
+          "success_flag": true,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "admissible": true,
+            "finite": true,
+            "nonnegative": true,
+            "amplitude_ok": true,
+            "cap_h_1": 0.114,
+            "domain_x": [
+              0.0,
+              3.15
+            ],
+            "minimum_h_1": 0.0,
+            "maximum_h_1": 0.05393054727230338,
+            "peak_x_grid": 0.8379,
+            "continuous_validity_proved": false
+          },
+          "train": {
+            "complete": true,
+            "n_total": 8,
+            "n_finite": 8,
+            "n_negative": 0,
+            "rmse_h_1": 0.0025615795118060633,
+            "mae_h_1": 0.0022724966395890117
+          },
+          "predictions_mu_h_1": [
+            0.02007776103721335,
+            0.03279981175716768,
+            0.041092860962130384,
+            0.05004953134897276,
+            0.05340112221257139,
+            0.04788171015536813,
+            0.04037651184103982,
+            0.03291179756521813,
+            0.026178481104198428
+          ],
+          "prediction_status": [
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite"
+          ]
+        },
+        "ablacao_local": {
+          "failed": false,
+          "selected_initialization": 14,
+          "parameters": [
+            0.11886286928035525,
+            0.46877099262693966,
+            12.53446454178859,
+            4.999999999999999
+          ],
+          "sse_train_h_2": 5.2493516762436716e-05,
+          "success_flag": true,
+          "boundary_indices_zero_based": [
+            3
+          ],
+          "diagnostic": {
+            "admissible": true,
+            "finite": true,
+            "nonnegative": true,
+            "amplitude_ok": true,
+            "cap_h_1": 0.114,
+            "domain_x": [
+              0.0,
+              3.1500000000000004
+            ],
+            "minimum_h_1": 0.0,
+            "maximum_h_1": 0.053930547272303384,
+            "peak_x_grid": 0.8379000000000001,
+            "continuous_validity_proved": false
+          },
+          "train": {
+            "complete": true,
+            "n_total": 8,
+            "n_finite": 8,
+            "n_negative": 0,
+            "rmse_h_1": 0.0025615795118060633,
+            "mae_h_1": 0.0022724966395890117
+          },
+          "predictions_mu_h_1": [
+            0.02007776103721335,
+            0.03279981175716768,
+            0.041092860962130384,
+            0.05004953134897276,
+            0.05340112221257139,
+            0.04788171015536813,
+            0.04037651184103982,
+            0.03291179756521813,
+            0.026178481104198428
+          ],
+          "prediction_status": [
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite",
+            "finite"
+          ]
+        }
+      },
+      "duration_seconds": 0.12860820000059903
+    }
+  ],
+  "references": {
+    "media_treino": 0.040625,
+    "previsoes_media_h_1": [
+      0.040625,
+      0.040625,
+      0.040625,
+      0.040625,
+      0.040625,
+      0.040625,
+      0.040625,
+      0.040625,
+      0.040625
+    ],
+    "previsoes_interpolacao_extensao_constante_h_1": [
+      0.035,
+      0.035,
+      0.038,
+      0.05,
+      0.057,
+      0.045,
+      0.041,
+      0.03,
+      0.029
+    ]
+  }
+}

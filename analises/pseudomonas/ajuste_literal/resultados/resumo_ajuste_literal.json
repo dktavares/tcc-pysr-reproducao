@@ -1,0 +1,304 @@
+{
+  "started_utc": "2026-10-20T02:51:40.319557+00:00",
+  "new_pysr_training": false,
+  "new_literal_fit": true,
+  "same_train_and_evaluation_as_archived_pysr": true,
+  "selection": "lowest converged finite training SSE, no evaluation-based selection",
+  "parameter_bounds": {
+    "lower": [
+      1e-08,
+      1e-06,
+      1700.0001,
+      0.05
+    ],
+    "upper": [
+      7.77,
+      170000.0,
+      17000.0,
+      10.0
+    ]
+  },
+  "starts": 13,
+  "seed": 42,
+  "S_train_mg_L": [
+    100.0,
+    200.0,
+    800.0,
+    1100.0,
+    1700.0
+  ],
+  "S_evaluation_mg_L": [
+    500.0,
+    1400.0
+  ],
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "literal_formula": "mu_m*S/(Ks+S)*(1-(S/Sm)**n)",
+  "previous_variant": "mu_m*S/(Ks+S)*(1-S/Sm)**n",
+  "source_hashes": {
+    "dados_aisami.json": "2f0af400f3b779b8b812ce92619a3d2edc79f4183f080981c7fb97db83b8568d",
+    "pysr_aisami.json": "db94eb9a61aea8ba0acab6a2f706ca756d5cb5a19ac0dc165ae1a8f19f05dbe0",
+    "luong_variante_anterior.json": "cb9adbfe27c60e40259e122f1c639cdf006fcd0441728d7c9b4ed520e5e17b96"
+  },
+  "elapsed_seconds": 0.5393203999992693,
+  "models": [
+    {
+      "model": "Luong_variante_anterior_reproduzida",
+      "parameters": {
+        "mu_m_h_1": 0.09448475876101052,
+        "Ks_mg_L": 14.144695836693638,
+        "Sm_mg_L": 2809.01302429343,
+        "n": 1.8330251932764994
+      },
+      "train": {
+        "n": 5,
+        "sse": 7.5447748188851554e-06,
+        "rmse_h_1": 0.001228395279939251,
+        "mae_h_1": 0.001009985210895533
+      },
+      "evaluation": {
+        "n": 2,
+        "sse": 6.032408033341467e-06,
+        "rmse_h_1": 0.0017367222048073011,
+        "mae_h_1": 0.0013198677977204754
+      },
+      "all": {
+        "n": 7,
+        "sse": 1.3577182852226621e-05,
+        "rmse_h_1": 0.0013926943492087876,
+        "mae_h_1": 0.0010985230928455166
+      },
+      "predictions_h_1": [
+        0.07745497735552623,
+        0.07707003501035928,
+        0.06415134833757768,
+        0.05022440914231874,
+        0.037517219871459256,
+        0.02640891606698137,
+        0.017057794438451235
+      ],
+      "active_mask": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "scaled_jacobian_singular_values": [
+        1.8472800768746778,
+        0.8615452277298918,
+        0.07705910211792819,
+        0.029110922119750804
+      ],
+      "scaled_jacobian_condition_number": 63.45659781149148,
+      "diagnostic_2000": {
+        "within_model_domain": true,
+        "mu_h_1": 0.009580118803541206,
+        "raw_formula_value_h_1": 0.009580118803541206,
+        "used_for_selection": false
+      },
+      "successful_starts": 13,
+      "total_starts": 13
+    },
+    {
+      "model": "Luong_literal_reajustado",
+      "parameters": {
+        "mu_m_h_1": 0.12077662112859769,
+        "Ks_mg_L": 26.51043798153543,
+        "Sm_mg_L": 2273.362689167876,
+        "n": 0.5317249407811613
+      },
+      "train": {
+        "n": 5,
+        "sse": 4.987609836271423e-06,
+        "rmse_h_1": 0.0009987602150938356,
+        "mae_h_1": 0.000790465549487393
+      },
+      "evaluation": {
+        "n": 2,
+        "sse": 1.0165700757584559e-05,
+        "rmse_h_1": 0.0022545177707865333,
+        "mae_h_1": 0.0017524340837174746
+      },
+      "all": {
+        "n": 7,
+        "sse": 1.5153310593855982e-05,
+        "rmse_h_1": 0.0014713118827308982,
+        "mae_h_1": 0.0010653137021245593
+      },
+      "predictions_h_1": [
+        0.07733420071720125,
+        0.07735813282041319,
+        0.06342917768980236,
+        0.049814609815387094,
+        0.03776651194569004,
+        0.0269340458572373,
+        0.017028161980951858
+      ],
+      "active_mask": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "scaled_jacobian_singular_values": [
+        2.0041459107276562,
+        0.7519618482571024,
+        0.15062013588896087,
+        0.02629549226571721
+      ],
+      "scaled_jacobian_condition_number": 76.2163297981139,
+      "diagnostic_2000": {
+        "within_model_domain": true,
+        "mu_h_1": 0.0078493860759263,
+        "raw_formula_value_h_1": 0.0078493860759263,
+        "used_for_selection": false
+      },
+      "successful_starts": 13,
+      "total_starts": 13
+    },
+    {
+      "model": "Luong_literal_parametros_publicados",
+      "parameters": {
+        "mu_m_h_1": 0.099,
+        "Ks_mg_L": 17.34,
+        "Sm_mg_L": 2053.0,
+        "n": 0.801
+      },
+      "train": {
+        "n": 5,
+        "sse": 1.858896450047074e-05,
+        "rmse_h_1": 0.0019281579033093084,
+        "mae_h_1": 0.00158013922226517
+      },
+      "evaluation": {
+        "n": 2,
+        "sse": 3.7842064360392805e-06,
+        "rmse_h_1": 0.0013755374287963379,
+        "mae_h_1": 0.001279630240259684
+      },
+      "all": {
+        "n": 7,
+        "sse": 2.237317093651002e-05,
+        "rmse_h_1": 0.001787782782287683,
+        "mae_h_1": 0.0014942795131207454
+      },
+      "predictions_h_1": [
+        0.07687185875599836,
+        0.07699474879182078,
+        0.06481574151416485,
+        0.051351211624549406,
+        0.03833815990023192,
+        0.02582499800531579,
+        0.013745748065172505
+      ],
+      "new_fit": false,
+      "comparable_training_protocol_established": false
+    },
+    {
+      "model": "PySR_semente_42",
+      "equation": "S*(-3.9689243e-5 - 0.08307831/(-S - 0.86320883))",
+      "new_fit": false,
+      "train": {
+        "n": 5,
+        "sse": 1.906757877748917e-05,
+        "rmse_h_1": 0.0019528225099833918,
+        "mae_h_1": 0.0016065775902116702
+      },
+      "evaluation": {
+        "n": 2,
+        "sse": 1.30598847047102e-05,
+        "rmse_h_1": 0.002555375188177873,
+        "mae_h_1": 0.002185834649950721
+      },
+      "all": {
+        "n": 7,
+        "sse": 3.212746348219937e-05,
+        "rmse_h_1": 0.002142343959385186,
+        "mae_h_1": 0.0017720796072799704
+      },
+      "predictions_h_1": [
+        0.07839838382324683,
+        0.07478343269777425,
+        0.06309050782809358,
+        0.05123736980743171,
+        0.03935499933777456,
+        0.027462177127995018,
+        0.01556443364407138
+      ]
+    },
+    {
+      "model": "PySR_semente_43",
+      "equation": "S*(-1*3.964284e-5 - 0.08301611/(-S - 0.80070376))",
+      "new_fit": false,
+      "train": {
+        "n": 5,
+        "sse": 1.906623580068708e-05,
+        "rmse_h_1": 0.0019527537377092422,
+        "mae_h_1": 0.0016043826143092594
+      },
+      "evaluation": {
+        "n": 2,
+        "sse": 1.3272335298733305e-05,
+        "rmse_h_1": 0.0025760760177771643,
+        "mae_h_1": 0.002203360849621862
+      },
+      "all": {
+        "n": 7,
+        "sse": 3.233857109942039e-05,
+        "rmse_h_1": 0.0021493710408735317,
+        "mae_h_1": 0.001775519252970003
+      },
+      "predictions_h_1": [
+        0.07839239299072422,
+        0.0747565107328137,
+        0.06306195993209374,
+        0.051218831939808654,
+        0.039348601489715314,
+        0.027468681631337453,
+        0.015584199636457562
+      ]
+    },
+    {
+      "model": "PySR_semente_44",
+      "equation": "S*(S*1.1015957e-8 - 6.539354e-5 + 0.097349666/(S + 16.28828))",
+      "new_fit": false,
+      "train": {
+        "n": 5,
+        "sse": 7.691796102402003e-06,
+        "rmse_h_1": 0.001240306099509472,
+        "mae_h_1": 0.0009428624266528248
+      },
+      "evaluation": {
+        "n": 2,
+        "sse": 5.236057296724915e-06,
+        "rmse_h_1": 0.0016180323384785786,
+        "mae_h_1": 0.0012969912298211005
+      },
+      "all": {
+        "n": 7,
+        "sse": 1.2927853399126919e-05,
+        "rmse_h_1": 0.0013589835171462802,
+        "mae_h_1": 0.0010440420847009034
+      },
+      "predictions_h_1": [
+        0.0772848875049981,
+        0.07738036863458861,
+        0.06433561929425434,
+        0.050142523652507646,
+        0.037325605845059374,
+        0.026270398246103464,
+        0.017092875455406366
+      ]
+    }
+  ],
+  "limitations": [
+    "five training points for four classical parameters",
+    "retrospective internal evaluation, not external validation",
+    "figure-derived values, original measurement uncertainty unavailable",
+    "published parameters are a separate descriptive reference",
+    "seed spread is not a confidence interval",
+    "no qualitative no-growth record was turned into a numeric zero"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "case": "acinetobacter_particao_01",
+  "seed": 43,
+  "protocol_sha256": "574b1a5e239b8dc49d25bc6552339fecb8c3ab011ef358710d4c6763ba2b78bf",
+  "failed": false,
+  "equation": "S*(0.000133110200000000)",
+  "complexity_g": 1,
+  "loss": 7.933804e-09,
+  "score": 0.0,
+  "predictions": [
+    0.01331102,
+    0.02662204,
+    0.03993306,
+    0.05324408,
+    0.06655509999999999,
+    0.07986612,
+    0.09317713999999999,
+    0.10648816,
+    0.13311019999999998
+  ],
+  "train": {
+    "sse": 0.023722073578679597,
+    "rmse": 0.05821398160319465,
+    "mae": 0.04902530571428571,
+    "r2": -4.0626376539865,
+    "mape_pct": 46.910884363017935
+  },
+  "evaluation": {
+    "sse": 0.026604659467201995,
+    "rmse": 0.11533572618057684,
+    "mae": 0.11503347,
+    "r2": -58.1214654826711,
+    "mape_pct": 85.57972833333332
+  },
+  "family_check": {
+    "numerator_degree": 1,
+    "denominator_degree": 0,
+    "canonical": "665551*S/5000000000",
+    "family": "other_rational"
+  },
+  "diagnostic": {
+    "finite": true,
+    "nonnegative": true,
+    "within_peak_limit": true,
+    "peak_limit": 0.3,
+    "maximum": 0.13976571,
+    "peak_S": 1050.0,
+    "minimum": 0.0,
+    "domain_min": 0,
+    "domain_max": 1050.0,
+    "observed_min": 100.0
+  },
+  "reserved_S": [
+    100.0,
+    200.0
+  ],
+  "train_S": [
+    300.0,
+    400.0,
+    500.0,
+    600.0,
+    700.0,
+    800.0,
+    1000.0
+  ],
+  "evaluation_contains_extrapolation": true,
+  "admissible_candidates": 1,
+  "total_candidates": 10,
+  "duration_seconds": 7.671019900008105
+}

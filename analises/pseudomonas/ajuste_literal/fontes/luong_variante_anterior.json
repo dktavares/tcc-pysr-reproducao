@@ -1,0 +1,42 @@
+{
+  "new_test": true,
+  "model": "Luong",
+  "added_after_initial_round": "included because the source paper highlights Luong; same split, train-only parameter selection",
+  "scipy_version": "1.16.3",
+  "starts": 13,
+  "bounds_lower": [
+    1e-08,
+    1e-06,
+    1700.0001,
+    0.05
+  ],
+  "bounds_upper": [
+    7.7700000000000005,
+    170000.0,
+    17000.0,
+    10.0
+  ],
+  "parameters": {
+    "mu_m_h_1": 0.09448475625357973,
+    "Ks_mg_L": 14.14469249247032,
+    "Sm_mg_L": 2809.0129164603472,
+    "n": 1.833025048168725
+  },
+  "rmse_train": 0.0012283952799391077,
+  "rmse_evaluation": 0.001736722504837681,
+  "mae_evaluation": 0.0013198679371511247,
+  "predictions": [
+    0.07745497777553752,
+    0.07707003457895419,
+    0.06415134789956074,
+    0.050224409051309996,
+    0.037517219994477886,
+    0.026408916226137013,
+    0.01705779447949513
+  ],
+  "mu_at_2000_diagnostic_not_scored": 0.009580118629106621,
+  "seconds": 0.12359570001717657,
+  "parameter_warning": [
+    "Ks"
+  ]
+}

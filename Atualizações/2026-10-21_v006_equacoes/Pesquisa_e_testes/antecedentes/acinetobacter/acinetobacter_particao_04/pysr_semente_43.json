@@ -1,0 +1,75 @@
+{
+  "case": "acinetobacter_particao_04",
+  "seed": 43,
+  "protocol_sha256": "574b1a5e239b8dc49d25bc6552339fecb8c3ab011ef358710d4c6763ba2b78bf",
+  "failed": false,
+  "equation": "S*(0.89067331127401/(13.6290045 - (-0.10074589)*S)**2)",
+  "complexity_g": 8,
+  "loss": 8.6781395e-11,
+  "score": 0.5110699435272164,
+  "predictions": [
+    0.1585221878525815,
+    0.15612623222351732,
+    0.1389458569673049,
+    0.12250677360334389,
+    0.10871814602844945,
+    0.09738864628818612,
+    0.08804335844923074,
+    0.08025452505227101,
+    0.06808587545938605
+  ],
+  "train": {
+    "sse": 0.00024125215245239485,
+    "rmse": 0.005870655262190497,
+    "mae": 0.004644358659069413,
+    "r2": 0.96422107908545,
+    "mape_pct": 4.180104746438252
+  },
+  "evaluation": {
+    "sse": 0.0014856021065539568,
+    "rmse": 0.02725437677285941,
+    "mae": 0.01990202091206602,
+    "r2": -28.712042131079162,
+    "mape_pct": 16.633572501401627
+  },
+  "family_check": {
+    "numerator_degree": 1,
+    "denominator_degree": 2,
+    "canonical": "8906733112740100*S/(101497343518921*S**2 + 27461323763330100*S + 1857497636610202500)",
+    "family": "Haldane",
+    "parameters": {
+      "mu_m": 0.32433735494694244,
+      "Ks": 67.64049878362283,
+      "Ki": 270.5619951344913
+    }
+  },
+  "diagnostic": {
+    "finite": true,
+    "nonnegative": true,
+    "within_peak_limit": true,
+    "peak_limit": 0.3,
+    "maximum": 0.16216867374885793,
+    "peak_S": 135.24,
+    "minimum": 0.0,
+    "domain_min": 0,
+    "domain_max": 1050.0,
+    "observed_min": 100.0
+  },
+  "reserved_S": [
+    100.0,
+    500.0
+  ],
+  "train_S": [
+    200.0,
+    300.0,
+    400.0,
+    600.0,
+    700.0,
+    800.0,
+    1000.0
+  ],
+  "evaluation_contains_extrapolation": true,
+  "admissible_candidates": 4,
+  "total_candidates": 10,
+  "duration_seconds": 7.503933799976949
+}

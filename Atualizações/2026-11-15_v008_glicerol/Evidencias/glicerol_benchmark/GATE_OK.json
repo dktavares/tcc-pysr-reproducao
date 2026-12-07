@@ -1,0 +1,11 @@
+{
+  "approved": true,
+  "approval_note": "Registro histórico de 15/11/2026. A execução foi limitada aos nove pontos de glicerol comercial após a conferência da Tabela 1 e do HTML arquivado. Os hashes abaixo identificam a versão usada nos ajustes, não a revisão editorial posterior. Não se trata de validação cega, teste com fonte exclusiva de carbono nem reprodução de um RMSE absoluto publicado.",
+  "dados_sha256": "c43fdff0cd3747e259742fab46b92a6e2df1f805e8eadd7966dad2628db56465",
+  "protocolo_sha256": "d38323e1b40803d5d20ae7204143d67dc362b76bd1c3656933f2fc818280f7cd",
+  "runner_sha256": "a7109f173b14931f58dc28aff5962aba3c8caa0f9b62e06f7fafe204ccf03bb1",
+  "fonte_html_sha256": "119a579f6c98b496315c67c3fc10a9bc474979d410a1c60f4fc439b75642799f",
+  "auditoria_sha256": "38b36bfb1baffe7d2e054323d58f8451dd601009c7890d999ea9cfd8b289ccb7",
+  "adendo_fonte_sha256": "fe920b820e24d4e4a2bed7aef04774be75f2ffa2f03db48c3f6ee26a7d3eef64",
+  "dados_conferidos_sha256": "18c1f046363cececb0a92f7356343a45b9e25c87a86df6fa0b0bea58471dc130"
+}
